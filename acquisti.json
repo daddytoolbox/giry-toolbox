@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-11-02",
- "richiamiVerificati": "2026-11-23",
+ "richiamiVerificati": "2026-11-30",
  "intro": "Qui il marchio non conta: contano i test di laboratorio indipendenti, le sostanze nocive e il prezzo. Ogni consiglio riporta chi l'ha testato, quando e quanto costava.",
  "metodo": [
   "**Test indipendenti prima di tutto**: ADAC, ÖAMTC e TCS (seggiolini, due volte l'anno), Stiftung Warentest, Öko-Test, Altroconsumo, Which?.",
@@ -206,8 +206,8 @@
        "dettagli": "40–105 cm · dalla nascita a circa 4 anni",
        "link": "https://www.oeamtc.at/tests/kindersitztest/kindersitztest-2026-fruehjahr/cybex-sirona-ti-87043263",
        "prezzoOggi": {
-        "valore": "399 €",
-        "data": "2026-11-02"
+        "valore": "399,95 € (shop ufficiale Cybex Italia)",
+        "data": "2026-11-30"
        }
       },
       {
@@ -493,7 +493,11 @@
         "Stiftung Warentest non pubblica gratis i punti deboli dei singoli modelli."
        ],
        "riassuntoDa": "myPram (blog di un negozio) e VKI",
-       "link": "https://www.mypram.com/de/magazin/kinderwagen-blog/britax-roemer-rio-stiftung-warentest-sieger-2026"
+       "link": "https://www.mypram.com/de/magazin/kinderwagen-blog/britax-roemer-rio-stiftung-warentest-sieger-2026",
+       "prezzoOggi": {
+        "valore": "449,90 € (set con navicella, Galaxus.it)",
+        "data": "2026-11-30"
+       }
       }
      ]
     }
@@ -635,8 +639,8 @@
        "riassuntoDa": "heidelberg24 (giornale)",
        "link": "https://www.heidelberg24.de/verbraucher/einkauf-test/babytragen-im-test-stiftung-warentest-ergebnisse-mangelhaft-faellt-durch-94389618.html",
        "prezzoOggi": {
-        "valore": "98 € (taglia 6, modello Prima, shop ufficiale)",
-        "data": "2026-11-09"
+        "valore": "98 € (modello Prima, shop ufficiale)",
+        "data": "2026-11-30"
        }
       },
       {
@@ -805,7 +809,11 @@
         "Voto numerico del Consumentenbond non pubblico (a pagamento)"
        ],
        "riassuntoDa": "Stiftung Warentest (sintesi dei risultati del Consumentenbond)",
-       "link": "https://www.test.de/Babyphones-im-Test-Die-Einfachen-sind-die-Besten-6322300-0/"
+       "link": "https://www.test.de/Babyphones-im-Test-Die-Einfachen-sind-die-Besten-6322300-0/",
+       "prezzoOggi": {
+        "valore": "124,73 € (Galaxus.it)",
+        "data": "2026-11-30"
+       }
       },
       {
        "nome": "Alecto DVM2043 (video)",
@@ -877,8 +885,8 @@
        "riassuntoDa": "inFranken (giornale)",
        "link": "https://www.infranken.de/ratgeber/verbraucher/babyphones-bei-stiftung-warentest-das-sind-die-testsieger-art-5680576",
        "prezzoOggi": {
-        "valore": "155 €",
-        "data": "2026-11-02"
+        "valore": "124,73 € (Galaxus.it)",
+        "data": "2026-11-30"
        }
       },
       {
@@ -982,8 +990,8 @@
        ],
        "link": "https://www.altroconsumo.it/vita-privata-famiglia/mamme-e-bimbi/consigli/pannolini-neonati-migliori-test",
        "prezzoOggi": {
-        "valore": "≈ 0,36 € a pannolino (9,99 € per 28)",
-        "data": "2026-11-09"
+        "valore": "≈ 0,32 € a pannolino (8,99 € per 28, farmacia online)",
+        "data": "2026-11-30"
        }
       },
       {

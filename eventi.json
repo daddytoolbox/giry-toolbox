@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-23",
+  "aggiornato": "2026-11-30",
   "nota": "Prima versione: risorse ricorrenti. Gli eventi della settimana verranno aggiunti dall'aggiornamento automatico.",
   "eventi": [
     {
@@ -123,15 +123,109 @@
       "prov": "GR"
     },
     {
-      "titolo": "Piccole Domeniche alla Pinacoteca Agnelli",
-      "data": "2026-11-29",
-      "ora": "11:00",
-      "dove": "Pinacoteca Agnelli, Lingotto, via Nizza 230/103, Torino",
+      "titolo": "Viaggio di una nuvola (spettacolo 1-4 anni)",
+      "data": "2026-12-05",
+      "ora": "17:30",
+      "dove": "Casa del Teatro Ragazzi e Giovani, Sala Piccola, corso Galileo Ferraris 266, Torino",
+      "eta": "0-3",
+      "tipo": "Spettacolo",
+      "descr": "Spettacolo di circa 35-40 minuti della compagnia La Baracca – Testoni Ragazzi per bambini da 1 a 4 anni. Biglietto 7 € anche sotto i 2 anni, acquisto online, non rimborsabile.",
+      "link": "https://casateatroragazzi.it/spettacoli/viaggio-di-una-nuvola/",
+      "gratuito": false,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Coccole e libri",
+      "data": "2026-12-07",
+      "dove": "Biblioteca civica Francesco Cognasso, Torino",
+      "eta": "gravidanza",
+      "tipo": "Lettura",
+      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì fino a giugno 2027. Orario e prenotazione da chiedere alla biblioteca.",
+      "link": "https://bct.comune.torino.it/eventi-attivita/coccole-e-libri-2",
+      "gratuito": null,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Coccole e libri",
+      "data": "2026-12-14",
+      "dove": "Biblioteca civica Francesco Cognasso, Torino",
+      "eta": "gravidanza",
+      "tipo": "Lettura",
+      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì fino a giugno 2027. Orario e prenotazione da chiedere alla biblioteca.",
+      "link": "https://bct.comune.torino.it/eventi-attivita/coccole-e-libri-2",
+      "gratuito": null,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Io sono… Noi siamo… – laboratorio 0-6 anni con Palazzo Madama",
+      "data": "2026-12-11",
+      "ora": "14:00",
+      "dove": "Nuova Biblioteca centrale (ex Torino Esposizioni), corso Massimo d'Azeglio 15, Torino",
       "eta": "0-3",
       "tipo": "Laboratorio",
-      "descr": "Un'ora al museo per bambini fino a 3 anni con un adulto. Prezzo 2026 da verificare sul sito della Pinacoteca.",
-      "link": "https://abbonamentomusei.it/en/evento/piccole-domeniche-e-family-afternoons",
-      "gratuito": false,
+      "descr": "Letture e attività creative su emozioni e differenze per famiglie con bambini da 0 a 6 anni (progetto Nutrirsi di cultura 0-6). Gratuito, prenotazione obbligatoria per email o al 011 4429629 (indirizzo in Dettagli).",
+      "link": "https://www.fondazionetorinomusei.it/en/evento/io-sono-noi-siamo/",
+      "gratuito": true,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Corner di lettura 0-3 anni – apertura della nuova Biblioteca centrale",
+      "data": "2026-12-11",
+      "ora": "14:00",
+      "dove": "Nuova Biblioteca centrale (ex Torino Esposizioni), corso Massimo d'Azeglio 15, Torino",
+      "eta": "0-3",
+      "tipo": "Lettura",
+      "descr": "Angolo con i primi libri per bambini da 0 a 3 anni, dalle 14 alle 18, nei giorni di festa per l'apertura della biblioteca. Gratuito, accesso libero fino a esaurimento posti.",
+      "link": "https://www.torinoclick.it/cultura/apre-la-nuova-biblioteca-centrale-al-valentino-tre-giorni-di-festa-dall11-al-13-dicembre/",
+      "gratuito": true,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Io, gli altri, tutti – laboratorio 0-6 anni con il MAO",
+      "data": "2026-12-12",
+      "ora": "10:30",
+      "dove": "Nuova Biblioteca centrale (ex Torino Esposizioni), corso Massimo d'Azeglio 15, Torino",
+      "eta": "0-3",
+      "tipo": "Laboratorio",
+      "descr": "Letture, arte e gioco su identità e stare insieme per famiglie con bambini da 0 a 6 anni. Gratuito, prenotazione obbligatoria per email (indirizzo in Dettagli).",
+      "link": "https://www.fondazionetorinomusei.it/en/evento/io-gli-altri-tutti/",
+      "gratuito": true,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Corner di lettura 0-3 anni con i Cantastorie",
+      "data": "2026-12-12",
+      "ora": "09:00",
+      "dove": "Nuova Biblioteca centrale (ex Torino Esposizioni), corso Massimo d'Azeglio 15, Torino",
+      "eta": "0-3",
+      "tipo": "Lettura",
+      "descr": "Angolo dei primi libri dalle 9 alle 15, con letture dei Cantastorie della Bibliotechina \"Il Bagnetto\" dalle 10 alle 11. Gratuito, accesso libero fino a esaurimento posti.",
+      "link": "https://www.torinoclick.it/cultura/apre-la-nuova-biblioteca-centrale-al-valentino-tre-giorni-di-festa-dall11-al-13-dicembre/",
+      "gratuito": true,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Abitare mondi – attività 0-6 anni con la GAM",
+      "data": "2026-12-13",
+      "ora": "15:00",
+      "dove": "Nuova Biblioteca centrale (ex Torino Esposizioni), corso Massimo d'Azeglio 15, Torino (Spazio famiglie)",
+      "eta": "0-3",
+      "tipo": "Laboratorio",
+      "descr": "Attività per famiglie con bambini da 0 a 6 anni, turni alle 15 e alle 16. Gratuita, prenotazione obbligatoria per email (indirizzo in Dettagli).",
+      "link": "https://www.torinoclick.it/cultura/apre-la-nuova-biblioteca-centrale-al-valentino-tre-giorni-di-festa-dall11-al-13-dicembre/",
+      "gratuito": true,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Corner di lettura 0-3 anni con la Bambyteca",
+      "data": "2026-12-13",
+      "ora": "13:00",
+      "dove": "Nuova Biblioteca centrale (ex Torino Esposizioni), corso Massimo d'Azeglio 15, Torino",
+      "eta": "0-3",
+      "tipo": "Lettura",
+      "descr": "Angolo dei primi libri dalle 13 alle 17, con letture della Bambyteca del FalkLab Falchera dalle 14:30 alle 15:30. Gratuito, accesso libero fino a esaurimento posti.",
+      "link": "https://www.torinoclick.it/cultura/apre-la-nuova-biblioteca-centrale-al-valentino-tre-giorni-di-festa-dall11-al-13-dicembre/",
+      "gratuito": true,
       "prov": "TO"
     }
   ],
