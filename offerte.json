@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-12-01",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,66 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Esselunga",
-   "tipo": "supermercato",
-   "volantino": "Volantino con Sottocosto",
-   "dal": "2026-11-19",
-   "al": "2026-11-28",
-   "link": "https://www.anteprimavolantino.it/148798/volantino-esselunga-dal-19-novembre-2026-in-anteprima/",
-   "fonte": "AnteprimaVolantino / Scontrino Felice (trascrizioni, fonti secondarie)"
-  },
-  {
-   "prov": "TO",
-   "nome": "MD",
-   "tipo": "discount",
-   "volantino": "Volantino con Speciale giocattolo",
-   "dal": "2026-11-17",
-   "al": "2026-11-29",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-md/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Penny",
-   "tipo": "discount",
-   "volantino": "Volantino settimanale",
-   "dal": "2026-11-19",
-   "al": "2026-11-29",
-   "link": "https://www.anteprimavolantino.it/148994/volantino-penny-dal-19-novembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Iperbimbo",
-   "tipo": "infanzia",
-   "volantino": "Black Friday (online)",
-   "dal": "2026-11-16",
-   "al": "2026-11-29",
-   "link": "https://www.iperbimbo.it/pages/black-friday-online",
-   "fonte": "Sito ufficiale (offerte online; validità nei negozi non indicata)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Esselunga",
-   "tipo": "supermercato",
-   "volantino": "Black Days",
-   "dal": "2026-11-16",
-   "al": "2026-11-29",
-   "link": "https://www.tuttoesselunga.com/volantini-esselunga/19-novembre-2026/",
-   "fonte": "TuttoEsselunga (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Ipercoop (Nova Coop)",
-   "tipo": "supermercato",
-   "volantino": "Black Friday",
-   "dal": "2026-11-19",
-   "al": "2026-11-30",
-   "link": "https://www.anteprimavolantino.it/149715/volantino-ipercoop-black-friday-dal-19-novembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
   {
    "prov": "TO",
    "nome": "Lidl",
@@ -108,6 +48,16 @@
   },
   {
    "prov": "TO",
+   "nome": "Acqua & Sapone",
+   "tipo": "supermercato",
+   "volantino": "Black Days (23-29/11) e Red Days (30/11-6/12)",
+   "dal": "2026-11-19",
+   "al": "2026-12-06",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
    "nome": "Prénatal",
    "tipo": "infanzia",
    "volantino": "Sconti fino al -40%",
@@ -125,6 +75,46 @@
    "al": "2026-12-09",
    "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
    "fonte": "Scontrino Felice (trascrizione, fonte secondaria)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Lidl",
+   "tipo": "discount",
+   "volantino": "Volantino settimanale (Natale, Parkside)",
+   "dal": "2026-12-03",
+   "al": "2026-12-09",
+   "link": "https://www.anteprimavolantino.it/151297/volantino-lidl-dal-3-dicembre-2026-in-anteprima/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Esselunga",
+   "tipo": "supermercato",
+   "volantino": "Un monte di sconti",
+   "dal": "2026-11-30",
+   "al": "2026-12-13",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-esselunga/",
+   "fonte": "Scontrino Felice, TuttoEsselunga, AnteprimaVolantino (trascrizioni, fonti secondarie)"
+  },
+  {
+   "prov": "TO",
+   "nome": "MD",
+   "tipo": "discount",
+   "volantino": "Volantino di dicembre (concorso di Natale)",
+   "dal": "2026-12-01",
+   "al": "2026-12-13",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-md/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (trascrizioni, fonti secondarie)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Penny",
+   "tipo": "discount",
+   "volantino": "Aspettando le Feste",
+   "dal": "2026-12-03",
+   "al": "2026-12-16",
+   "link": "https://www.anteprimavolantino.it/151484/volantino-penny-dal-3-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
   },
   {
    "prov": "TO",
@@ -178,6 +168,16 @@
   },
   {
    "prov": "TO",
+   "nome": "Acqua & Sapone",
+   "tipo": "supermercato",
+   "volantino": "Prezzi Ribassati",
+   "dal": "2026-11-09",
+   "al": "2026-12-27",
+   "link": "https://www.anteprimavolantino.it/149273/volantino-acqua-e-sapone-ribassati-novembre-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
    "nome": "Iperbimbo",
    "tipo": "infanzia",
    "volantino": "Catalogo giocattoli",
@@ -225,76 +225,9 @@
    "al": "2027-01-06",
    "link": "https://www.tuttoesselunga.com/promozioni/giocattoli-esselunga-2026/",
    "fonte": "TuttoEsselunga (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Bennet",
-   "tipo": "supermercato",
-   "volantino": "Sotto costo",
-   "dal": "2026-11-19",
-   "al": "2026-11-28",
-   "link": "https://www.promoqui.it/volantino/bennet",
-   "fonte": "PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Esselunga",
-   "tipo": "supermercato",
-   "volantino": "Un monte di sconti",
-   "dal": "2026-11-30",
-   "al": "2026-12-13",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-esselunga/",
-   "fonte": "Scontrino Felice, TuttoEsselunga, AnteprimaVolantino (trascrizioni, fonti secondarie)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Lidl",
-   "tipo": "discount",
-   "volantino": "Volantino settimanale (Natale, Parkside)",
-   "dal": "2026-12-03",
-   "al": "2026-12-09",
-   "link": "https://www.anteprimavolantino.it/151297/volantino-lidl-dal-3-dicembre-2026-in-anteprima/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Acqua & Sapone",
-   "tipo": "supermercato",
-   "volantino": "Black Days (23-29/11) e Red Days (30/11-6/12)",
-   "dal": "2026-11-19",
-   "al": "2026-12-06",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita"
   }
  ],
  "offerte": [
-  {
-   "prov": "TO",
-   "negozio": "Esselunga",
-   "dal": "2026-11-19",
-   "al": "2026-11-28",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-esselunga/",
-   "fonte": "Scontrino Felice e TuttoEsselunga (trascrizioni del volantino, fonti secondarie). Sottocosto solo nei negozi aderenti",
-   "cat": "salviette",
-   "prodotto": "Pampers Baby-Dry salviette",
-   "formato": "500 salviette (Sottocosto, −68%; prezzo barrato 24,70 € secondo TuttoEsselunga e PromoQui)",
-   "pezzi": 500,
-   "prezzo": 7.9,
-   "prezzoPieno": 24.7
-  },
-  {
-   "prov": "TO",
-   "negozio": "Esselunga",
-   "dal": "2026-11-19",
-   "al": "2026-11-28",
-   "link": "https://www.tuttoesselunga.com/volantini-esselunga/19-novembre-2026/",
-   "fonte": "TuttoEsselunga e AnteprimaVolantino (trascrizioni, fonti secondarie); prezzo precedente da PromoQui (aggregatore). Sottocosto solo nei negozi aderenti",
-   "cat": "pannolini",
-   "prodotto": "Pampers Baby-Dry Ultrapacco (Apri e Chiudi o Mutandino)",
-   "formato": "Apri e Chiudi 111-180 pz o Mutandino 102-144 pz secondo la taglia: pezzi variabili, prezzo al pannolino non calcolabile. Prezzo precedente 52,98 € (−53%) secondo PromoQui",
-   "prezzo": 24.9,
-   "prezzoPieno": 52.98
-  },
   {
    "prov": "TO",
    "negozio": "Ipercoop (Nova Coop)",
@@ -360,47 +293,6 @@
    "formato": "età non indicata nella trascrizione",
    "prezzo": 12.5,
    "prezzoPieno": 18.9
-  },
-  {
-   "prov": "TO",
-   "negozio": "Iperbimbo",
-   "dal": "2026-11-16",
-   "al": "2026-11-29",
-   "link": "https://www.iperbimbo.it/pages/black-friday-online",
-   "fonte": "Sito ufficiale Iperbimbo (offerta online; nei negozi non indicato)",
-   "cat": "accessori",
-   "prodotto": "Stokke Tripp Trapp (seggiolone)",
-   "formato": "seggiolone evolutivo",
-   "prezzo": 199.0,
-   "prezzoPieno": 249.0,
-   "condizioni": "offerta online"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Iperbimbo",
-   "dal": "2026-11-16",
-   "al": "2026-11-29",
-   "link": "https://www.iperbimbo.it/pages/black-friday-online",
-   "fonte": "Sito ufficiale Iperbimbo (offerta online; nei negozi non indicato)",
-   "cat": "accessori",
-   "prodotto": "Cuscino per Stokke Tripp Trapp",
-   "formato": "cuscino per seggiolone",
-   "prezzo": 45.0,
-   "prezzoPieno": 49.0,
-   "condizioni": "offerta online"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Iperbimbo",
-   "dal": "2026-11-16",
-   "al": "2026-11-29",
-   "link": "https://www.iperbimbo.it/pages/black-friday-online",
-   "fonte": "Sito ufficiale Iperbimbo (offerta online; nei negozi non indicato)",
-   "cat": "viaggio",
-   "prodotto": "Chicco BebèCare Easy-Tech (dispositivo antiabbandono)",
-   "formato": "sconto non indicato",
-   "prezzo": 19.9,
-   "condizioni": "offerta online"
   },
   {
    "prov": "TO",
@@ -513,20 +405,6 @@
   {
    "prov": "TO",
    "negozio": "Acqua & Sapone",
-   "dal": "2026-11-23",
-   "al": "2026-11-29",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita",
-   "cat": "pannolini",
-   "prodotto": "Pampers Baby-Dry o Baby-Dry Mutandino, taglie assortite",
-   "formato": "Quadri pacco, pezzi non indicati: prezzo al pannolino non calcolabile (−37%)",
-   "prezzo": 16.99,
-   "prezzoPieno": 26.99,
-   "condizioni": "Black Days, max 6 pezzi"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
    "dal": "2026-11-19",
    "al": "2026-12-06",
    "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
@@ -561,6 +439,18 @@
    "formato": "2 × 72 salviette",
    "pezzi": 144,
    "prezzo": 2.49
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "dal": "2026-11-09",
+   "al": "2026-12-27",
+   "link": "https://www.anteprimavolantino.it/149273/volantino-acqua-e-sapone-ribassati-novembre-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione del volantino Prezzi Ribassati, fonte secondaria). Volantino valido in Piemonte; fino a esaurimento scorte",
+   "cat": "pannolini",
+   "prodotto": "Huggies Unistar pannolini, misure assortite",
+   "formato": "Pezzi e prezzo pieno non indicati: prezzo al pannolino non calcolabile",
+   "prezzo": 2.99
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
