@@ -1,5 +1,5 @@
 {
- "verificato": "2026-11-07",
+ "verificato": "2026-12-02",
  "intro": "Le pratiche da fare prima e dopo la nascita, in ordine di tempo, con i passaggi concreti. Poi i bonus e i congedi in vigore oggi.",
  "avviso": [
   "Informazioni generali prese da fonti ufficiali (INPS, Ministero dell'Interno, Ministero della Giustizia, Agenzia delle Entrate, leggi). Non sono consulenza legale, fiscale o del lavoro.",
@@ -355,7 +355,7 @@
    ],
    "aChi": "Tutte le famiglie con figli, residenti in Italia. L'ISEE cambia solo l'importo.",
    "come": "Domanda INPS dal 7° mese di gravidanza ed entro 120 giorni dalla nascita (vedi la pratica sopra).",
-   "verificato": "2026-11-07",
+   "verificato": "2026-12-02",
    "fonti": [
     {
      "t": "INPS – Circolare 7 del 30/01/2026",
@@ -379,7 +379,7 @@
    ],
    "aChi": "Genitori di bambini nati, adottati o in affido preadottivo dal 1° gennaio al 31 dicembre 2026.",
    "come": "Sito INPS (SPID, CIE, CNS), app INPS Mobile, Contact Center 803.164 o patronato, dopo aver aggiornato la DSU con il bambino.",
-   "verificato": "2026-11-07",
+   "verificato": "2026-12-02",
    "fonti": [
     {
      "t": "INPS – Bonus nuovi nati 2026 (ago 2026)",
@@ -404,7 +404,7 @@
    ],
    "aChi": "Il genitore che paga la retta: fatture e domanda devono essere intestate alla stessa persona.",
    "come": "Online sul sito INPS o tramite patronato, allegando la ricevuta di almeno una retta.",
-   "verificato": "2026-11-07",
+   "verificato": "2026-12-02",
    "fonti": [
     {
      "t": "Informazione Fiscale – Circolare INPS 29 del 27/03/2026 (fonte secondaria)",
@@ -421,15 +421,20 @@
    "dettagli": [
     "Per madri lavoratrici (dipendenti o autonome) con almeno 2 figli, il più piccolo sotto i 10 anni, oppure con 3 o più figli, il più piccolo sotto i 18 anni.",
     "Redditi da lavoro fino a 40.000 € l'anno.",
-    "Le mensilità del 2026 vengono pagate tutte insieme a dicembre."
+    "**Domanda entro il 31 dicembre 2026** (entro il 31 gennaio 2027 per chi raggiunge i requisiti solo a dicembre).",
+    "Le domande presentate in tempo vengono pagate in un'unica soluzione a dicembre 2026; quelle successive dal 2027."
    ],
    "aChi": "Non vale per il primo figlio.",
    "come": "Domanda all'INPS (online, Contact Center o patronato) quando apre il servizio.",
-   "verificato": "2026-11-07",
+   "verificato": "2026-12-02",
    "fonti": [
     {
      "t": "INPS – Circolare 106 del 16/10/2026",
      "u": "https://lentepubblica.it/wp-content/uploads/2026/10/18014_Circolare-numero-106-del-16-10-2026.pdf"
+    },
+    {
+     "t": "INPS – Comunicato stampa: nuovo bonus mamme, al via le domande (ott 2026)",
+     "u": "https://www.inps.it/content/dam/inps-site/it/scorporati/comunicati-stampa/2026/10/Allegati/4197_CS-nuovo-Bonus-mamme-al-via-le-domande.pdf"
     }
    ]
   }
@@ -497,21 +502,25 @@
  ],
  "inArrivo": {
   "titolo": "In discussione: legge di bilancio 2027",
-  "testo": "Il governo ha approvato a fine ottobre 2026 il disegno di legge di bilancio 2027, ora all'esame del Parlamento. **Non è ancora legge**: i contenuti possono cambiare fino all'approvazione di fine dicembre.",
+  "testo": "Il disegno di legge di bilancio 2027 (A.C. 3174-bis) è all'esame della Camera: voto in commissione Bilancio a metà dicembre, in aula dal 18 dicembre, poi il Senato entro fine mese. **Non è ancora legge**: i contenuti possono cambiare con gli emendamenti. Qui sotto il testo presentato dal governo.",
   "voci": [
-   "Un fondo per ogni nuovo nato, con un versamento dello Stato da 100 € che i genitori possono integrare fino ai 18 anni.",
-   "Congedo parentale all'80% che sale a 4 mesi per figlio (5 per il secondo, 6 per il terzo).",
-   "Bonus mamme lavoratrici reso strutturale.",
-   "Un voucher per baby-sitter fino a 500 € al mese per 3 mesi per i genitori che lavorano."
+   "Fondo \"Valore nuovi nati\" (art. 58): per i nati dal 1° gennaio 2027 l'INPS apre un conto intestato al bambino con un versamento dello Stato di 100 € l'anno fino ai 18 anni. Genitori e parenti possono aggiungere somme, con detrazione del 19% fino a 1.000 € l'anno. Non servirebbe una domanda.",
+   "Congedo parentale all'80% (art. 59): da 3 a 4 mesi per il primo figlio, 5 per il secondo, 6 dal terzo, da usare entro i 6 anni del bambino. Per chi finisce il congedo di maternità o paternità dopo il 31 dicembre 2026.",
+   "Bonus mamme lavoratrici strutturale (art. 57): dal 2027 100 € al mese, pagati ogni tre mesi, alle madri con 2 figli (fino ai 10 anni del secondo) o più (fino ai 18 anni del più piccolo) e reddito da lavoro fino a 40.000 €.",
+   "Voucher per genitori lavoratori autonomi (art. 60): fino a 500 € al mese per 3 mesi per baby-sitter o nido, dopo il congedo di maternità o paternità e in alternativa al congedo parentale. Sperimentale 2027-2029."
   ],
   "fonti": [
    {
-    "t": "QuiFinanza – Manovra 2027, le misure per le famiglie (fonte secondaria)",
-    "u": "https://quifinanza.it/fisco-tasse/bonus-fiscali/bonus-famiglie-manovra-2027/1021852/amp/"
+    "t": "Camera dei deputati – Dossier legge di bilancio 2027, A.C. 3174-bis, vol. I (artt. 57-60)",
+    "u": "https://documenti.camera.it/leg19/dossier/pdf/VQ3174_1.pdf"
    },
    {
-    "t": "MySolution – Approvato in CdM il ddl di bilancio 2027 (29 ott 2026)",
-    "u": "https://www.mysolution.it/lavoro/informazioni/news/2026/10/29/approvato-in-cdm-lo-schema-di-disegno-di-legge-di-bilancio-2027/"
+    "t": "Camera dei deputati – Scheda del ddl A.C. 3174-bis e iter",
+    "u": "https://camera.it/leg19/126?idDocumento=3174-bis&leg=19"
+   },
+   {
+    "t": "Sky TG24 – Calendario di approvazione della manovra (1 dic 2026, fonte secondaria)",
+    "u": "https://tg24.sky.it/politica/2026/12/01/manovra-2027-legge-bilancio-calendario"
    }
   ]
  }
