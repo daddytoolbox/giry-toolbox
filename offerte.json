@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01",
+ "aggiornato": "2026-12-04",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -18,36 +18,6 @@
  "negozi": [
   {
    "prov": "TO",
-   "nome": "Lidl",
-   "tipo": "discount",
-   "volantino": "Black Week",
-   "dal": "2026-11-26",
-   "al": "2026-12-02",
-   "link": "https://www.anteprimavolantino.it/150259/volantino-lidl-dal-26-novembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Pam",
-   "tipo": "supermercato",
-   "volantino": "Sotto prezzo",
-   "dal": "2026-11-19",
-   "al": "2026-12-02",
-   "link": "https://www.volantinofacile.it/pam/volantino-pam/to-torino-10121/volantino-5047376",
-   "fonte": "VolantinoFacile (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Ipercoop (Nova Coop)",
-   "tipo": "supermercato",
-   "volantino": "Volantino Ipercoop",
-   "dal": "2026-11-19",
-   "al": "2026-12-02",
-   "link": "https://www.anteprimavolantino.it/149623/volantino-ipercoop-dal-19-novembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
    "nome": "Acqua & Sapone",
    "tipo": "supermercato",
    "volantino": "Black Days (23-29/11) e Red Days (30/11-6/12)",
@@ -55,6 +25,16 @@
    "al": "2026-12-06",
    "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
    "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Coop (Nova Coop)",
+   "tipo": "supermercato",
+   "volantino": "Sconti fino al 50%",
+   "dal": "2026-11-26",
+   "al": "2026-12-06",
+   "link": "https://www.promoqui.it/negozi/torino/corso-novara/1191602",
+   "fonte": "PromoQui (aggregatore), punto vendita di corso Novara"
   },
   {
    "prov": "TO",
@@ -108,6 +88,16 @@
   },
   {
    "prov": "TO",
+   "nome": "Spazio Conad",
+   "tipo": "supermercato",
+   "volantino": "Scontatissimi fino al 50% (Piemonte)",
+   "dal": "2026-12-04",
+   "al": "2026-12-13",
+   "link": "https://www.promoqui.it/torino/spazio-conad",
+   "fonte": "PromoQui (aggregatore)"
+  },
+  {
+   "prov": "TO",
    "nome": "Penny",
    "tipo": "discount",
    "volantino": "Aspettando le Feste",
@@ -115,6 +105,25 @@
    "al": "2026-12-16",
    "link": "https://www.anteprimavolantino.it/151484/volantino-penny-dal-3-dicembre-2026/",
    "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Ipercoop (Nova Coop)",
+   "tipo": "supermercato",
+   "volantino": "Volantino Ipercoop di dicembre",
+   "dal": "2026-12-03",
+   "al": "2026-12-16",
+   "link": "https://www.anteprimavolantino.it/152218/volantino-ipercoop-dal-3-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). La pagina non dice in quali regioni vale: controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Pam",
+   "tipo": "supermercato",
+   "volantino": "Natale sta arrivando ed è subito festa!",
+   "al": "2026-12-16",
+   "link": "https://www.doveconviene.it/torino/volantino/pam",
+   "fonte": "DoveConviene (aggregatore); data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -165,6 +174,16 @@
    "al": "2026-12-24",
    "link": "https://www.promoqui.it/volantino/conad/1730628",
    "fonte": "PromoQui (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Eurospin",
+   "tipo": "discount",
+   "volantino": "Volantino di Natale",
+   "dal": "2026-12-10",
+   "al": "2026-12-24",
+   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
   },
   {
    "prov": "TO",
@@ -225,22 +244,19 @@
    "al": "2027-01-06",
    "link": "https://www.tuttoesselunga.com/promozioni/giocattoli-esselunga-2026/",
    "fonte": "TuttoEsselunga (trascrizione, fonte secondaria)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Spazio Conad",
+   "tipo": "supermercato",
+   "volantino": "Catalogo giocattolo (anche Piemonte)",
+   "dal": "2026-11-13",
+   "al": "2027-01-06",
+   "link": "https://www.promoqui.it/torino/spazio-conad",
+   "fonte": "PromoQui (aggregatore)"
   }
  ],
  "offerte": [
-  {
-   "prov": "TO",
-   "negozio": "Ipercoop (Nova Coop)",
-   "dal": "2026-11-19",
-   "al": "2026-12-02",
-   "link": "https://www.anteprimavolantino.it/149623/volantino-ipercoop-dal-19-novembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)",
-   "cat": "pannolini",
-   "prodotto": "Pampers Progressi (pannolini o mutandine)",
-   "formato": "pezzi e prezzo pieno non indicati nella trascrizione",
-   "prezzo": 29.9,
-   "test": "Pampers Progressi Newborn: 75/100 Altroconsumo"
-  },
   {
    "prov": "TO",
    "negozio": "Esselunga",
@@ -368,42 +384,6 @@
   },
   {
    "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-30",
-   "al": "2026-12-02",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-lidl/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Validi da lunedì 30/11 secondo questa fonte (un altro aggregatore indica dal 26/11); età non indicata",
-   "cat": "giochi",
-   "prodotto": "Lupilu trenino in legno",
-   "formato": "5 o 6 pezzi",
-   "prezzo": 4.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-30",
-   "al": "2026-12-02",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-lidl/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Validi da lunedì 30/11 secondo questa fonte (un altro aggregatore indica dal 26/11); età non indicata",
-   "cat": "giochi",
-   "prodotto": "Lupilu pista in legno fattoria o dinosauro",
-   "formato": "1 pista",
-   "prezzo": 19.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-30",
-   "al": "2026-12-02",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-lidl/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Validi da lunedì 30/11 secondo questa fonte (un altro aggregatore indica dal 26/11); età non indicata",
-   "cat": "giochi",
-   "prodotto": "Lupilu gioco a incastro, memory o dadi con lettere in legno",
-   "formato": "1 gioco a scelta",
-   "prezzo": 7.99
-  },
-  {
-   "prov": "TO",
    "negozio": "Acqua & Sapone",
    "dal": "2026-11-19",
    "al": "2026-12-06",
@@ -451,6 +431,56 @@
    "prodotto": "Huggies Unistar pannolini, misure assortite",
    "formato": "Pezzi e prezzo pieno non indicati: prezzo al pannolino non calcolabile",
    "prezzo": 2.99
+  },
+  {
+   "prov": "TO",
+   "negozio": "Eurospin",
+   "dal": "2026-12-10",
+   "al": "2026-12-24",
+   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Giocattoli in quantità limitata; date della singola offerta non indicate: vale il periodo del volantino",
+   "cat": "giochi",
+   "prodotto": "Chicco giochi sensoriali e multiattività per i più piccoli",
+   "formato": "Modello e età non indicati",
+   "prezzo": 14.99
+  },
+  {
+   "prov": "TO",
+   "negozio": "Eurospin",
+   "dal": "2026-12-10",
+   "al": "2026-12-24",
+   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Giocattoli in quantità limitata; date della singola offerta non indicate: vale il periodo del volantino",
+   "cat": "giochi",
+   "prodotto": "Lisciani Carotina Baby mini tavolino educativo",
+   "formato": "Età non indicata",
+   "prezzo": 7.99
+  },
+  {
+   "prov": "TO",
+   "negozio": "Eurospin",
+   "dal": "2026-12-10",
+   "al": "2026-12-24",
+   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Giocattoli in quantità limitata; date della singola offerta non indicate: vale il periodo del volantino",
+   "cat": "giochi",
+   "prodotto": "Valigetta multiattività Barbie o Jurassic World",
+   "formato": "Età non indicata",
+   "prezzo": 7.99,
+   "prezzoPieno": 9.99,
+   "condizioni": "con l'app Eurospin Family"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Lidl",
+   "dal": "2026-12-07",
+   "al": "2026-12-09",
+   "link": "https://www.anteprimavolantino.it/151297/volantino-lidl-dal-3-dicembre-2026-in-anteprima/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Data di fine non indicata per questo articolo: vale la fine del volantino, fino a esaurimento",
+   "cat": "abbigliamento",
+   "prodotto": "Pigiama bambino a tema Grinch",
+   "formato": "Taglie non indicate",
+   "prezzo": 7.99
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
