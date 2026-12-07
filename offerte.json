@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-07",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,26 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Acqua & Sapone",
-   "tipo": "supermercato",
-   "volantino": "Black Days (23-29/11) e Red Days (30/11-6/12)",
-   "dal": "2026-11-19",
-   "al": "2026-12-06",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita"
-  },
-  {
-   "prov": "TO",
-   "nome": "Coop (Nova Coop)",
-   "tipo": "supermercato",
-   "volantino": "Sconti fino al 50%",
-   "dal": "2026-11-26",
-   "al": "2026-12-06",
-   "link": "https://www.promoqui.it/negozi/torino/corso-novara/1191602",
-   "fonte": "PromoQui (aggregatore), punto vendita di corso Novara"
-  },
   {
    "prov": "TO",
    "nome": "Prénatal",
@@ -254,6 +234,46 @@
    "al": "2027-01-06",
    "link": "https://www.promoqui.it/torino/spazio-conad",
    "fonte": "PromoQui (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Acqua & Sapone",
+   "tipo": "supermercato",
+   "volantino": "Volantino di Natale (con cashback Pampers)",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice e scontOmaggio (trascrizioni del volantino, fonti secondarie). Volantino valido anche in Piemonte; controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Coop (Nova Coop)",
+   "tipo": "supermercato",
+   "volantino": "Il Buono dei prodotti Coop",
+   "dal": "2026-12-07",
+   "al": "2026-12-13",
+   "link": "https://www.promoqui.it/novara/coop",
+   "fonte": "PromoQui (aggregatore), pagina di Novara (Piemonte): la pagina non dice se vale anche a Torino, controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Lidl",
+   "tipo": "discount",
+   "volantino": "Sottoprezzi (Mega Offerte 10-13 dicembre)",
+   "dal": "2026-12-10",
+   "al": "2026-12-16",
+   "link": "https://www.anteprimavolantino.it/153207/volantino-lidl-dal-10-dicembre-2026-in-anteprima/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PromoQui (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Prénatal",
+   "tipo": "infanzia",
+   "volantino": "Volantino di Natale",
+   "dal": "2026-12-01",
+   "al": "2026-12-24",
+   "link": "https://www.portavolantino.it/prenatal/prenatal-volantino-da-martedi-01-12-2026-175744/",
+   "fonte": "PortaVolantino (aggregatore). La trascrizione non riporta i prezzi: controlla il volantino in negozio"
   }
  ],
  "offerte": [
@@ -385,44 +405,6 @@
   {
    "prov": "TO",
    "negozio": "Acqua & Sapone",
-   "dal": "2026-11-19",
-   "al": "2026-12-06",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita. Date della singola offerta non indicate: vale il periodo del volantino",
-   "cat": "pannolini",
-   "prodotto": "Pampers Sole e Luna o Sole e Luna Mutandino, taglie assortite",
-   "formato": "Pezzi e prezzo pieno non indicati",
-   "prezzo": 16.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-11-19",
-   "al": "2026-12-06",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita. Date della singola offerta non indicate: vale il periodo del volantino",
-   "cat": "salviette",
-   "prodotto": "Trudi Baby Care salviette",
-   "formato": "72 salviette",
-   "pezzi": 72,
-   "prezzo": 1.49
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-11-19",
-   "al": "2026-12-06",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita. Date della singola offerta non indicate: vale il periodo del volantino",
-   "cat": "salviette",
-   "prodotto": "Speedy Care Pure Water salviette baby",
-   "formato": "2 × 72 salviette",
-   "pezzi": 144,
-   "prezzo": 2.49
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
    "dal": "2026-11-09",
    "al": "2026-12-27",
    "link": "https://www.anteprimavolantino.it/149273/volantino-acqua-e-sapone-ribassati-novembre-dicembre-2026/",
@@ -481,6 +463,73 @@
    "prodotto": "Pigiama bambino a tema Grinch",
    "formato": "Taglie non indicate",
    "prezzo": 7.99
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
+   "cat": "pannolini",
+   "prodotto": "Pampers Baby Dry o Baby Dry Mutandino, misure assortite",
+   "formato": "1 confezione (pezzi non indicati); 2 confezioni 18,90 €, 3 confezioni 24,90 €",
+   "prezzo": 10.9,
+   "condizioni": "cashback Pampers fino a 15 € ogni 30 € di prodotti (10 € senza un Mutandino), scontrino da caricare sull'app Coccole Pampers entro 15 giorni"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
+   "cat": "pannolini",
+   "prodotto": "Pampers Progressi o Progressi Mutandino, misure assortite",
+   "formato": "1 confezione (pezzi non indicati); 2 confezioni 16,90 €",
+   "prezzo": 8.9,
+   "condizioni": "cashback Pampers fino a 15 € ogni 30 € di prodotti (10 € senza un Mutandino), scontrino da caricare sull'app Coccole Pampers entro 15 giorni",
+   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
+   "cat": "salviette",
+   "prodotto": "Soffice Baby salviette",
+   "formato": "72 salviette",
+   "pezzi": 72,
+   "prezzo": 0.79
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
+   "cat": "salviette",
+   "prodotto": "Farmacotone Naturalbebé salviette",
+   "formato": "72 salviette",
+   "pezzi": 72,
+   "prezzo": 1.49
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
+   "cat": "salviette",
+   "prodotto": "Fresh&Clean salviette baby Comfort o Delicate",
+   "formato": "2 × 72 salviette",
+   "pezzi": 144,
+   "prezzo": 2.99,
+   "condizioni": "in omaggio animaletti 3D da montare"
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
