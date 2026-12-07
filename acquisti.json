@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-02",
- "richiamiVerificati": "2026-11-30",
+ "richiamiVerificati": "2026-12-07",
  "intro": "Qui il marchio non conta: contano i test di laboratorio indipendenti, le sostanze nocive e il prezzo. Ogni consiglio riporta chi l'ha testato, quando e quanto costava.",
  "metodo": [
   "**Test indipendenti prima di tutto**: ADAC, ÖAMTC e TCS (seggiolini, due volte l'anno), Stiftung Warentest, Öko-Test, Altroconsumo, Which?.",
@@ -823,6 +823,10 @@
        "data": "2026-07",
        "prezzo": "da circa 150 € in Germania",
        "q": "Alecto DVM2043",
+       "prezzoOggi": {
+        "valore": "149 € (Galaxus.it, consegna prevista a gennaio)",
+        "data": "2026-12-07"
+       },
        "perche": "Il migliore tra i 15 modelli con video; viene dopo il Philips perché, come tutti i video del test, ha batteria e portata molto inferiori a un buon audio e costa di più.",
        "pro": [
         "Buona qualità di suono e immagine",
