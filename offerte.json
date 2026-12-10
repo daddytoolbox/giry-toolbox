@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-10",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,36 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Prénatal",
-   "tipo": "infanzia",
-   "volantino": "Sconti fino al -40%",
-   "dal": "2026-11-03",
-   "al": "2026-12-08",
-   "link": "https://www.promoqui.it/volantino/prenatal/1738590",
-   "fonte": "PromoQui / DoveConviene (aggregatori)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Eurospin",
-   "tipo": "discount",
-   "volantino": "Volantino settimanale",
-   "dal": "2026-11-26",
-   "al": "2026-12-09",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
-   "fonte": "Scontrino Felice (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Lidl",
-   "tipo": "discount",
-   "volantino": "Volantino settimanale (Natale, Parkside)",
-   "dal": "2026-12-03",
-   "al": "2026-12-09",
-   "link": "https://www.anteprimavolantino.it/151297/volantino-lidl-dal-3-dicembre-2026-in-anteprima/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
   {
    "prov": "TO",
    "nome": "Esselunga",
@@ -274,6 +244,36 @@
    "al": "2026-12-24",
    "link": "https://www.portavolantino.it/prenatal/prenatal-volantino-da-martedi-01-12-2026-175744/",
    "fonte": "PortaVolantino (aggregatore). La trascrizione non riporta i prezzi: controlla il volantino in negozio"
+  },
+  {
+   "prov": "TO",
+   "nome": "Carrefour Iper",
+   "tipo": "supermercato",
+   "volantino": "Grandi offerte",
+   "dal": "2026-12-01",
+   "al": "2026-12-12",
+   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
+   "fonte": "PromoQui (aggregatore), pagina di Caselle Torinese"
+  },
+  {
+   "prov": "TO",
+   "nome": "Carrefour Iper",
+   "tipo": "supermercato",
+   "volantino": "Oh! Oh! Oh! Occasioni di Natale!",
+   "dal": "2026-12-10",
+   "al": "2026-12-26",
+   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
+   "fonte": "PromoQui (aggregatore), pagina di Caselle Torinese"
+  },
+  {
+   "prov": "TO",
+   "nome": "Carrefour Market",
+   "tipo": "supermercato",
+   "volantino": "Occasioni di Natale",
+   "dal": "2026-12-10",
+   "al": "2026-12-26",
+   "link": "https://www.anteprimavolantino.it/153742/volantino-carrefour-market-dal-10-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e DoveConviene Torino (aggregatore). Offerte del weekend 10-13 e 17-20 dicembre; i prodotti variano col punto vendita"
   }
  ],
  "offerte": [
@@ -380,30 +380,6 @@
   },
   {
    "prov": "TO",
-   "negozio": "Eurospin",
-   "dal": "2026-11-26",
-   "al": "2026-12-09",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
-   "fonte": "Scontrino Felice (trascrizione, fonte secondaria)",
-   "cat": "abbigliamento",
-   "prodotto": "Set 3 calzini antiscivolo bambino/a",
-   "formato": "taglie non indicate",
-   "prezzo": 5.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Eurospin",
-   "dal": "2026-11-26",
-   "al": "2026-12-09",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
-   "fonte": "Scontrino Felice (trascrizione, fonte secondaria)",
-   "cat": "abbigliamento",
-   "prodotto": "Babbuccia bambino/a",
-   "formato": "taglie non indicate",
-   "prezzo": 5.99
-  },
-  {
-   "prov": "TO",
    "negozio": "Acqua & Sapone",
    "dal": "2026-11-09",
    "al": "2026-12-27",
@@ -451,18 +427,6 @@
    "prezzo": 7.99,
    "prezzoPieno": 9.99,
    "condizioni": "con l'app Eurospin Family"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-12-07",
-   "al": "2026-12-09",
-   "link": "https://www.anteprimavolantino.it/151297/volantino-lidl-dal-3-dicembre-2026-in-anteprima/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Data di fine non indicata per questo articolo: vale la fine del volantino, fino a esaurimento",
-   "cat": "abbigliamento",
-   "prodotto": "Pigiama bambino a tema Grinch",
-   "formato": "Taglie non indicate",
-   "prezzo": 7.99
   },
   {
    "prov": "TO",
@@ -530,6 +494,18 @@
    "pezzi": 144,
    "prezzo": 2.99,
    "condizioni": "in omaggio animaletti 3D da montare"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Carrefour Iper",
+   "dal": "2026-12-01",
+   "al": "2026-12-12",
+   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
+   "fonte": "PromoQui (aggregatore), volantino \"Grandi offerte\". Numero di pannolini e prezzo pieno non indicati",
+   "cat": "pannolini",
+   "prodotto": "Pampers Progressi pannolini",
+   "formato": "confezione (pezzi non indicati)",
+   "prezzo": 16.49
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
