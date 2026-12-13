@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-10",
+ "aggiornato": "2026-12-13",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -48,6 +48,16 @@
   },
   {
    "prov": "TO",
+   "nome": "Coop (Nova Coop)",
+   "tipo": "supermercato",
+   "volantino": "Il Buono dei prodotti Coop",
+   "dal": "2026-12-07",
+   "al": "2026-12-13",
+   "link": "https://www.promoqui.it/novara/coop",
+   "fonte": "PromoQui (aggregatore), pagina di Novara (Piemonte): la pagina non dice se vale anche a Torino, controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
    "nome": "Penny",
    "tipo": "discount",
    "volantino": "Aspettando le Feste",
@@ -74,6 +84,36 @@
    "al": "2026-12-16",
    "link": "https://www.doveconviene.it/torino/volantino/pam",
    "fonte": "DoveConviene (aggregatore); data di inizio non indicata"
+  },
+  {
+   "prov": "TO",
+   "nome": "Lidl",
+   "tipo": "discount",
+   "volantino": "Sottoprezzi (Mega Offerte 10-13 dicembre)",
+   "dal": "2026-12-10",
+   "al": "2026-12-16",
+   "link": "https://www.anteprimavolantino.it/153207/volantino-lidl-dal-10-dicembre-2026-in-anteprima/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PromoQui (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Acqua & Sapone",
+   "tipo": "supermercato",
+   "volantino": "Volantino di Natale (con cashback Pampers)",
+   "dal": "2026-12-07",
+   "al": "2026-12-20",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
+   "fonte": "Scontrino Felice e scontOmaggio (trascrizioni del volantino, fonti secondarie). Volantino valido anche in Piemonte; controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Aldi",
+   "tipo": "discount",
+   "volantino": "Volantino settimanale",
+   "dal": "2026-12-14",
+   "al": "2026-12-20",
+   "link": "https://www.anteprimavolantino.it/153371/volantino-aldi-dal-14-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Nessuna offerta su pannolini o prodotti per neonati"
   },
   {
    "prov": "TO",
@@ -137,6 +177,36 @@
   },
   {
    "prov": "TO",
+   "nome": "Prénatal",
+   "tipo": "infanzia",
+   "volantino": "Volantino di Natale",
+   "dal": "2026-12-01",
+   "al": "2026-12-24",
+   "link": "https://www.portavolantino.it/prenatal/prenatal-volantino-da-martedi-01-12-2026-175744/",
+   "fonte": "PortaVolantino (aggregatore). La trascrizione non riporta i prezzi: controlla il volantino in negozio"
+  },
+  {
+   "prov": "TO",
+   "nome": "Carrefour Iper",
+   "tipo": "supermercato",
+   "volantino": "Oh! Oh! Oh! Occasioni di Natale!",
+   "dal": "2026-12-10",
+   "al": "2026-12-26",
+   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
+   "fonte": "PromoQui (aggregatore), pagina di Caselle Torinese"
+  },
+  {
+   "prov": "TO",
+   "nome": "Carrefour Market",
+   "tipo": "supermercato",
+   "volantino": "Occasioni di Natale",
+   "dal": "2026-12-10",
+   "al": "2026-12-26",
+   "link": "https://www.anteprimavolantino.it/153742/volantino-carrefour-market-dal-10-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e DoveConviene Torino (aggregatore). Offerte del weekend 10-13 e 17-20 dicembre; i prodotti variano col punto vendita"
+  },
+  {
+   "prov": "TO",
    "nome": "Acqua & Sapone",
    "tipo": "supermercato",
    "volantino": "Prezzi Ribassati",
@@ -144,6 +214,16 @@
    "al": "2026-12-27",
    "link": "https://www.anteprimavolantino.it/149273/volantino-acqua-e-sapone-ribassati-novembre-dicembre-2026/",
    "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Volantino valido in Piemonte; controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Lidl",
+   "tipo": "discount",
+   "volantino": "Volantino di Natale",
+   "dal": "2026-12-17",
+   "al": "2026-12-27",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-lidl/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (trascrizioni, fonti secondarie). Alcune offerte partono il 21 e il 23 dicembre"
   },
   {
    "prov": "TO",
@@ -189,6 +269,46 @@
    "prov": "TO",
    "nome": "Esselunga",
    "tipo": "supermercato",
+   "volantino": "Volantino di Natale",
+   "dal": "2026-12-14",
+   "al": "2026-12-31",
+   "link": "https://www.tuttoesselunga.com/volantini-esselunga/14-dicembre-2026/",
+   "fonte": "TuttoEsselunga e AnteprimaVolantino (trascrizioni, fonti secondarie). Nessuna offerta di prezzo su prodotti per bambini"
+  },
+  {
+   "prov": "TO",
+   "nome": "MD",
+   "tipo": "discount",
+   "volantino": "Volantino di Natale",
+   "dal": "2026-12-15",
+   "al": "2026-12-31",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-md/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (trascrizioni, fonti secondarie)"
+  },
+  {
+   "prov": "TO",
+   "nome": "MD",
+   "tipo": "discount",
+   "volantino": "Catalogo di Natale",
+   "dal": "2026-12-07",
+   "al": "2026-12-31",
+   "link": "https://www.anteprimavolantino.it/153510/md-catalogo-di-natale-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Tigotà",
+   "tipo": "supermercato",
+   "volantino": "Buone feste",
+   "dal": "2026-12-01",
+   "al": "2026-12-31",
+   "link": "https://www.promoqui.it/torino/tigota",
+   "fonte": "PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Esselunga",
+   "tipo": "supermercato",
    "volantino": "Speciale Giocattoli",
    "dal": "2026-10-22",
    "al": "2027-01-06",
@@ -204,76 +324,6 @@
    "al": "2027-01-06",
    "link": "https://www.promoqui.it/torino/spazio-conad",
    "fonte": "PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Acqua & Sapone",
-   "tipo": "supermercato",
-   "volantino": "Volantino di Natale (con cashback Pampers)",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice e scontOmaggio (trascrizioni del volantino, fonti secondarie). Volantino valido anche in Piemonte; controlla il tuo punto vendita"
-  },
-  {
-   "prov": "TO",
-   "nome": "Coop (Nova Coop)",
-   "tipo": "supermercato",
-   "volantino": "Il Buono dei prodotti Coop",
-   "dal": "2026-12-07",
-   "al": "2026-12-13",
-   "link": "https://www.promoqui.it/novara/coop",
-   "fonte": "PromoQui (aggregatore), pagina di Novara (Piemonte): la pagina non dice se vale anche a Torino, controlla il tuo punto vendita"
-  },
-  {
-   "prov": "TO",
-   "nome": "Lidl",
-   "tipo": "discount",
-   "volantino": "Sottoprezzi (Mega Offerte 10-13 dicembre)",
-   "dal": "2026-12-10",
-   "al": "2026-12-16",
-   "link": "https://www.anteprimavolantino.it/153207/volantino-lidl-dal-10-dicembre-2026-in-anteprima/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Prénatal",
-   "tipo": "infanzia",
-   "volantino": "Volantino di Natale",
-   "dal": "2026-12-01",
-   "al": "2026-12-24",
-   "link": "https://www.portavolantino.it/prenatal/prenatal-volantino-da-martedi-01-12-2026-175744/",
-   "fonte": "PortaVolantino (aggregatore). La trascrizione non riporta i prezzi: controlla il volantino in negozio"
-  },
-  {
-   "prov": "TO",
-   "nome": "Carrefour Iper",
-   "tipo": "supermercato",
-   "volantino": "Grandi offerte",
-   "dal": "2026-12-01",
-   "al": "2026-12-12",
-   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
-   "fonte": "PromoQui (aggregatore), pagina di Caselle Torinese"
-  },
-  {
-   "prov": "TO",
-   "nome": "Carrefour Iper",
-   "tipo": "supermercato",
-   "volantino": "Oh! Oh! Oh! Occasioni di Natale!",
-   "dal": "2026-12-10",
-   "al": "2026-12-26",
-   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
-   "fonte": "PromoQui (aggregatore), pagina di Caselle Torinese"
-  },
-  {
-   "prov": "TO",
-   "nome": "Carrefour Market",
-   "tipo": "supermercato",
-   "volantino": "Occasioni di Natale",
-   "dal": "2026-12-10",
-   "al": "2026-12-26",
-   "link": "https://www.anteprimavolantino.it/153742/volantino-carrefour-market-dal-10-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e DoveConviene Torino (aggregatore). Offerte del weekend 10-13 e 17-20 dicembre; i prodotti variano col punto vendita"
   }
  ],
  "offerte": [
@@ -497,15 +547,27 @@
   },
   {
    "prov": "TO",
-   "negozio": "Carrefour Iper",
-   "dal": "2026-12-01",
-   "al": "2026-12-12",
-   "link": "https://www.promoqui.it/caselle-torinese/volantino/carrefour",
-   "fonte": "PromoQui (aggregatore), volantino \"Grandi offerte\". Numero di pannolini e prezzo pieno non indicati",
+   "negozio": "MD",
    "cat": "pannolini",
-   "prodotto": "Pampers Progressi pannolini",
+   "prodotto": "Piccolino Baby pannolini, taglie assortite",
    "formato": "confezione (pezzi non indicati)",
-   "prezzo": 16.49
+   "prezzo": 5.99,
+   "dal": "2026-12-15",
+   "al": "2026-12-31",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-md/",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Numero di pannolini e prezzo pieno non indicati"
+  },
+  {
+   "prov": "TO",
+   "negozio": "MD",
+   "cat": "giochi",
+   "prodotto": "Clementoni giochi baby assortiti",
+   "formato": "1 gioco (modelli assortiti)",
+   "prezzo": 6.99,
+   "dal": "2026-12-07",
+   "al": "2026-12-31",
+   "link": "https://www.anteprimavolantino.it/153510/md-catalogo-di-natale-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Prezzo pieno non indicato"
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
