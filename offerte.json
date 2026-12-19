@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16",
+ "aggiornato": "2026-12-19",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,76 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Penny",
-   "tipo": "discount",
-   "volantino": "Aspettando le Feste",
-   "dal": "2026-12-03",
-   "al": "2026-12-16",
-   "link": "https://www.anteprimavolantino.it/151484/volantino-penny-dal-3-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Ipercoop (Nova Coop)",
-   "tipo": "supermercato",
-   "volantino": "Volantino Ipercoop di dicembre",
-   "dal": "2026-12-03",
-   "al": "2026-12-16",
-   "link": "https://www.anteprimavolantino.it/152218/volantino-ipercoop-dal-3-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). La pagina non dice in quali regioni vale: controlla il tuo punto vendita"
-  },
-  {
-   "prov": "TO",
-   "nome": "Pam",
-   "tipo": "supermercato",
-   "volantino": "Natale sta arrivando ed è subito festa!",
-   "al": "2026-12-16",
-   "link": "https://www.promoqui.it/volantino/pam/1767607",
-   "fonte": "PromoQui Collegno e DoveConviene Torino (aggregatori)",
-   "dal": "2026-12-03"
-  },
-  {
-   "prov": "TO",
-   "nome": "Lidl",
-   "tipo": "discount",
-   "volantino": "Sottoprezzi (Mega Offerte 10-13 dicembre)",
-   "dal": "2026-12-10",
-   "al": "2026-12-16",
-   "link": "https://www.anteprimavolantino.it/153207/volantino-lidl-dal-10-dicembre-2026-in-anteprima/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Coop",
-   "tipo": "supermercato",
-   "volantino": "Offerte valide dal 7 al 16 dicembre",
-   "dal": "2026-12-07",
-   "al": "2026-12-16",
-   "link": "https://www.promoqui.it/volantino/coop/1772603",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Bennet",
-   "tipo": "supermercato",
-   "volantino": "Imperdibili sconti 50% Natale",
-   "dal": "2026-12-03",
-   "al": "2026-12-16",
-   "link": "https://www.promoqui.it/volantino/bennet/1767423",
-   "fonte": "PromoQui (aggregatore); la pagina non indica i punti vendita, controlla il tuo"
-  },
-  {
-   "prov": "TO",
-   "nome": "Spazio Conad",
-   "tipo": "supermercato",
-   "volantino": "Buono spesa 15 € Spazio Piemonte",
-   "dal": "2026-12-11",
-   "al": "2026-12-17",
-   "link": "https://www.promoqui.it/volantino/spazio-conad/1767584",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
   {
    "prov": "TO",
    "nome": "Acqua & Sapone",
@@ -298,6 +228,36 @@
   },
   {
    "prov": "TO",
+   "nome": "Bennet",
+   "tipo": "supermercato",
+   "volantino": "Volantino Extra",
+   "dal": "2026-12-17",
+   "al": "2026-12-27",
+   "link": "https://www.portavolantino.it/offerte/cirie/bennet/",
+   "fonte": "PortaVolantino (aggregatore), pagina di Cirié"
+  },
+  {
+   "prov": "TO",
+   "nome": "Aldi",
+   "tipo": "discount",
+   "volantino": "Prezzi Bassi",
+   "dal": "2026-12-21",
+   "al": "2026-12-27",
+   "link": "https://www.anteprimavolantino.it/154771/volantino-aldi-con-i-prezzi-bassi-dal-21-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Nessuna offerta su pannolini o prodotti per neonati"
+  },
+  {
+   "prov": "TO",
+   "nome": "Mercatò",
+   "tipo": "supermercato",
+   "volantino": "Volantino dal 14 dicembre",
+   "dal": "2026-12-14",
+   "al": "2026-12-27",
+   "link": "https://www.portavolantino.it/mercato/mercato-volantino-da-lunedi-14-12-2026-176608/",
+   "fonte": "PortaVolantino (aggregatore). La pagina non dice in quali negozi vale: controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
    "nome": "Conad",
    "tipo": "supermercato",
    "volantino": "Buone Feste",
@@ -320,11 +280,11 @@
    "prov": "TO",
    "nome": "Penny",
    "tipo": "discount",
-   "volantino": "Volantino dal 17 dicembre",
+   "volantino": "Natale Penny",
    "dal": "2026-12-17",
    "al": "2026-12-28",
-   "link": "https://www.portavolantino.it/penny/penny-volantino-da-giovedi-17-12-2026-176725/",
-   "fonte": "PortaVolantino (aggregatore). La pagina non dice in quali regioni vale: controlla il tuo punto vendita"
+   "link": "https://www.anteprimavolantino.it/155459/volantino-penny-dal-17-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PortaVolantino (aggregatore). Nessuna offerta per bambini; la pagina non dice in quali regioni vale"
   },
   {
    "prov": "TO",
@@ -418,6 +378,36 @@
   },
   {
    "prov": "TO",
+   "nome": "Coop",
+   "tipo": "supermercato",
+   "volantino": "Volantino Coop Piemonte",
+   "dal": "2026-12-17",
+   "al": "2026-12-31",
+   "link": "https://www.centrovolantini.it/node/2157",
+   "fonte": "CentroVolantini (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Ipercoop (Nova Coop)",
+   "tipo": "supermercato",
+   "volantino": "Volantino dal 17 dicembre",
+   "dal": "2026-12-17",
+   "al": "2026-12-31",
+   "link": "https://www.anteprimavolantino.it/155389/volantino-ipercoop-dal-17-dicembre-2026/",
+   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PortaVolantino (aggregatore). La pagina cita le offerte per i soci Nova Coop ma non elenca i negozi: controlla il tuo. I prezzi dei pannolini sono solo nelle immagini"
+  },
+  {
+   "prov": "TO",
+   "nome": "Bennet",
+   "tipo": "supermercato",
+   "volantino": "Volantino dal 17 dicembre",
+   "dal": "2026-12-17",
+   "al": "2026-12-31",
+   "link": "https://www.portavolantino.it/bennet/bennet-volantino-da-giovedi-17-12-2026-176766/",
+   "fonte": "PortaVolantino (aggregatore), elencato nella pagina di Cirié"
+  },
+  {
+   "prov": "TO",
    "nome": "Ipercoop (Nova Coop)",
    "tipo": "supermercato",
    "volantino": "Feste! Si va in scena",
@@ -488,13 +478,23 @@
   },
   {
    "prov": "TO",
+   "nome": "Toys Center",
+   "tipo": "infanzia",
+   "volantino": "Volantino dal 26 dicembre",
+   "dal": "2026-12-26",
+   "al": "2027-01-06",
+   "link": "https://www.portavolantino.it/toys-center/toys-center-volantino-da-sabato-26-12-2026-176764/",
+   "fonte": "PortaVolantino (aggregatore). La pagina non dice in quali regioni vale: controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
    "nome": "Acqua & Sapone",
    "tipo": "supermercato",
-   "volantino": "Volantino dal 21 dicembre (con cashback Pampers: 20 € ogni 40 € con un Mutandino, fino al 5 gennaio)",
+   "volantino": "Volantino dal 21 dicembre (con cashback Pampers)",
    "dal": "2026-12-21",
    "al": "2027-01-07",
    "link": "https://www.scontomaggio.com/volantini/anteprima-volantino-acqua-e-sapone-dicembre-gennaio-2027/",
-   "fonte": "scontOmaggio (trascrizione, fonte secondaria). Valido anche in Piemonte; i prezzi dei prodotti sono solo nelle immagini"
+   "fonte": "scontOmaggio e AnteprimaVolantino (trascrizioni, fonti secondarie). Valido anche in Piemonte. Sul cashback Pampers (spesa di 40 €) non concordano: 20 € con un Mutandino fino al 5 gennaio per la prima, 10 € fino al 9 gennaio per la seconda. Leggi il regolamento prima di comprare"
   }
  ],
  "offerte": [
@@ -553,54 +553,6 @@
   },
   {
    "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-03",
-   "al": "2027-01-06",
-   "link": "https://www.offertevolantini.it/offerte/lupilu/lidl",
-   "fonte": "OfferteVolantini (aggregatore, fonte secondaria); fino a esaurimento scorte",
-   "cat": "giochi",
-   "prodotto": "Lupilu puzzle sonoro in legno",
-   "formato": "età e prezzo pieno non indicati",
-   "prezzo": 9.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-03",
-   "al": "2027-01-06",
-   "link": "https://www.offertevolantini.it/offerte/lupilu/lidl",
-   "fonte": "OfferteVolantini (aggregatore, fonte secondaria); fino a esaurimento scorte",
-   "cat": "giochi",
-   "prodotto": "Lupilu set veicoli e pista in legno",
-   "formato": "età e prezzo pieno non indicati",
-   "prezzo": 7.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-02",
-   "al": "2026-12-31",
-   "link": "https://www.offertevolantini.it/offerte/lupilu/lidl",
-   "fonte": "OfferteVolantini (aggregatore, fonte secondaria); fino a esaurimento scorte",
-   "cat": "abbigliamento",
-   "prodotto": "Lupilu giacca da sci bimbi",
-   "formato": "taglie non indicate",
-   "prezzo": 12.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Lidl",
-   "dal": "2026-11-02",
-   "al": "2026-12-31",
-   "link": "https://www.offertevolantini.it/offerte/lupilu/lidl",
-   "fonte": "OfferteVolantini (aggregatore, fonte secondaria); fino a esaurimento scorte",
-   "cat": "abbigliamento",
-   "prodotto": "Lupilu pantaloni da sci bimbi",
-   "formato": "taglie non indicate",
-   "prezzo": 9.99
-  },
-  {
-   "prov": "TO",
    "negozio": "Acqua & Sapone",
    "dal": "2026-11-09",
    "al": "2026-12-27",
@@ -610,30 +562,6 @@
    "prodotto": "Huggies Unistar pannolini, misure assortite",
    "formato": "Pezzi e prezzo pieno non indicati: prezzo al pannolino non calcolabile",
    "prezzo": 2.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Eurospin",
-   "dal": "2026-12-10",
-   "al": "2026-12-24",
-   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Giocattoli in quantità limitata; date della singola offerta non indicate: vale il periodo del volantino",
-   "cat": "giochi",
-   "prodotto": "Chicco giochi sensoriali e multiattività per i più piccoli",
-   "formato": "Modello e età non indicati",
-   "prezzo": 14.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Eurospin",
-   "dal": "2026-12-10",
-   "al": "2026-12-24",
-   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Giocattoli in quantità limitata; date della singola offerta non indicate: vale il periodo del volantino",
-   "cat": "giochi",
-   "prodotto": "Lisciani Carotina Baby mini tavolino educativo",
-   "formato": "Età non indicata",
-   "prezzo": 7.99
   },
   {
    "prov": "TO",
@@ -668,12 +596,13 @@
    "dal": "2026-12-07",
    "al": "2026-12-20",
    "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
+   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria); prezzo pieno da OfferteVolantini (aggregatore)",
    "cat": "salviette",
    "prodotto": "Soffice Baby salviette",
    "formato": "72 salviette",
    "pezzi": 72,
-   "prezzo": 0.79
+   "prezzo": 0.79,
+   "prezzoPieno": 0.99
   },
   {
    "prov": "TO",
@@ -716,18 +645,6 @@
   },
   {
    "prov": "TO",
-   "negozio": "MD",
-   "cat": "giochi",
-   "prodotto": "Clementoni giochi baby assortiti",
-   "formato": "1 gioco (modelli assortiti)",
-   "prezzo": 6.99,
-   "dal": "2026-12-07",
-   "al": "2026-12-31",
-   "link": "https://www.anteprimavolantino.it/153510/md-catalogo-di-natale-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Prezzo pieno non indicato"
-  },
-  {
-   "prov": "TO",
    "negozio": "Carrefour (spesa online)",
    "cat": "pannolini",
    "prodotto": "Huggies Little Movers pannolini taglia 4 (7-18 kg)",
@@ -735,10 +652,10 @@
    "prezzo": 25.99,
    "pezzi": 150,
    "prezzoPieno": 46.9,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2027-01-06",
    "link": "https://www.carrefour.it/p/huggies-little-movers-pannolini-4-7-18-kg-150-pz/5029053583402.html",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -749,10 +666,10 @@
    "prezzo": 22.79,
    "pezzi": 126,
    "prezzoPieno": 37.99,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2026-12-26",
    "link": "https://www.carrefour.it/p/huggies-little-movers-pannolini-3-4-9-kg-126-pz/5029053583358.html",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -763,10 +680,10 @@
    "prezzo": 25.99,
    "pezzi": 126,
    "prezzoPieno": 46.9,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2027-01-06",
    "link": "https://www.carrefour.it/p/huggies-little-movers-pannolini-5-11-25-kg-126-pz/5029053583419.html",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -777,10 +694,10 @@
    "prezzo": 25.99,
    "pezzi": 120,
    "prezzoPieno": 46.9,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2027-01-06",
-   "link": "https://www.carrefour.it/spesa-online/prodotti-prima-infanzia/pannolini/",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "link": "https://www.carrefour.it/p/huggies-little-movers-pants-4-9-14-kg-120-pz/5029053580043.html",
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -791,10 +708,10 @@
    "prezzo": 22.79,
    "pezzi": 84,
    "prezzoPieno": 37.99,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2026-12-26",
    "link": "https://www.carrefour.it/p/huggies-little-pannolini-6-15-30-kg-84-pz/5029053583389.html",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -805,10 +722,10 @@
    "prezzo": 22.79,
    "pezzi": 80,
    "prezzoPieno": 37.99,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2026-12-26",
    "link": "https://www.carrefour.it/p/huggies-little-movers-pants-5-12-17-kg-80-pz/5029053580029.html",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -819,10 +736,10 @@
    "prezzo": 3.59,
    "pezzi": 30,
    "prezzoPieno": 4.85,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2027-05-09",
-   "link": "https://www.carrefour.it/spesa-online/prodotti-prima-infanzia/igiene-e-cura-neonato/",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata"
+   "link": "https://www.carrefour.it/p/benexe-naso-soluzione-fisiologica-igiene-di-naso-e-occhi-baby-30-x-5-ml/8033971601206.html",
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   },
   {
    "prov": "TO",
@@ -831,10 +748,10 @@
    "prodotto": "Fissan Bagnetto Delicato",
    "formato": "400 ml",
    "prezzo": 3.09,
-   "condizioni": "solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "al": "2026-12-26",
-   "link": "https://www.carrefour.it/spesa-online/prodotti-prima-infanzia/igiene-e-cura-neonato/",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata. Prezzo pieno non indicato"
+   "link": "https://www.carrefour.it/p/fissan-bagnetto-delicato-400-ml/0810170060021.html",
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata. Prezzo pieno non indicato"
   },
   {
    "prov": "TO",
@@ -876,15 +793,115 @@
   },
   {
    "prov": "TO",
-   "negozio": "Lidl",
-   "cat": "abbigliamento",
-   "prodotto": "Lupilu pigiama in pile da bambini",
-   "formato": "taglie e prezzo pieno non indicati",
-   "prezzo": 4.99,
-   "dal": "2026-11-02",
+   "negozio": "Conad",
+   "cat": "pannolini",
+   "prodotto": "Pampers Progressi o Progressi Mutandino",
+   "formato": "confezione (pezzi non indicati)",
+   "prezzo": 8.79,
+   "prezzoPieno": 10.99,
+   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)",
+   "dal": "2026-12-14",
+   "al": "2026-12-28",
+   "link": "https://www.promoqui.it/volantino/conad/1767470",
+   "fonte": "PromoQui (aggregatore), volantino Buone Feste elencato tra quelli di Torino; il prezzo cambia tra le zone Conad"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Acqua & Sapone",
+   "cat": "pannolini",
+   "prodotto": "Pampers Sole e Luna pannolini",
+   "formato": "60 pannolini, taglia non indicata (confronto con un riferimento di taglia 1)",
+   "pezzi": 60,
+   "prezzo": 8.9,
+   "dal": "2026-12-01",
    "al": "2026-12-31",
-   "link": "https://www.offertevolantini.it/offerte/lupilu",
-   "fonte": "OfferteVolantini (aggregatore, fonte secondaria); fino a esaurimento scorte"
+   "link": "https://www.offertevolantini.it/negozi/acqua-e-sapone/offerte/pampers-pannolini-sole-luna-offerta-70397865/",
+   "fonte": "OfferteVolantini (aggregatore, fonte secondaria). La pagina non dice in quali regioni vale: controlla il tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Bimbostore",
+   "cat": "pannolini",
+   "prodotto": "Pampers Sole e Luna Esapack taglia 4 (7-18 kg)",
+   "formato": "102 pannolini (confronto con un riferimento di taglia 1)",
+   "pezzi": 102,
+   "prezzo": 26.99,
+   "prezzoPieno": 35.29,
+   "condizioni": "online il 19/12 risultava esaurito: chiedi in negozio",
+   "dal": "2026-12-03",
+   "al": "2026-12-24",
+   "link": "https://www.bimbostore.com/prodotto/pampers-esapack-sole-e-luna-taglia-maxi-102-pz/",
+   "fonte": "Prezzi e pezzi dal sito ufficiale; date del volantino da PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Bimbostore",
+   "cat": "pannolini",
+   "prodotto": "Huggies Little Movers Megapack taglia 3 (4-9 kg)",
+   "formato": "126 pannolini (confronto con un riferimento di taglia 1)",
+   "pezzi": 126,
+   "prezzo": 28.99,
+   "prezzoPieno": 30.99,
+   "condizioni": "sul sito il 19/12 era a 22,99 € ma esaurito: in negozio chiedi quale prezzo vale",
+   "dal": "2026-12-03",
+   "al": "2026-12-24",
+   "link": "https://www.bimbostore.com/prodotto/huggies-ultra-comfort-megapack-tg-3-126-pezzi/",
+   "fonte": "PromoQui (aggregatore), volantino Buon Natale! di Torino; numero di pezzi dal sito ufficiale"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Bimbostore",
+   "cat": "pannolini",
+   "prodotto": "Pampers Progressi kit primi mesi",
+   "formato": "84 pannolini (56 Newborn + 28 Mini)",
+   "pezzi": 84,
+   "prezzo": 21.99,
+   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)",
+   "dal": "2026-12-03",
+   "al": "2026-12-24",
+   "link": "https://www.bimbostore.com/prodotto/pampers-kit-primi-mesi-progressi-scorta-primi-mesi-x84-2828-newborn-28-mini/",
+   "fonte": "PromoQui (aggregatore), volantino Buon Natale! di Torino; numero di pezzi dal sito ufficiale. Prezzo pieno non indicato"
+  },
+  {
+   "prov": "TO",
+   "cat": "salviette",
+   "prodotto": "Nice Baby salviette al talco",
+   "formato": "72 salviette",
+   "pezzi": 72,
+   "prezzo": 0.79,
+   "prezzoPieno": 1.15,
+   "al": "2026-12-26",
+   "link": "https://www.carrefour.it/p/nice-baby-talco-salviette-72-pz/8009432019316.html",
+   "negozio": "Carrefour (spesa online)",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
+  },
+  {
+   "prov": "TO",
+   "cat": "salviette",
+   "prodotto": "Fria Baby Sensation salviette",
+   "formato": "70 salviette",
+   "pezzi": 70,
+   "prezzo": 2.15,
+   "prezzoPieno": 3.05,
+   "al": "2027-05-09",
+   "link": "https://www.carrefour.it/p/fria-baby-sensation-70-pz/8009432043540.html",
+   "negozio": "Carrefour (spesa online)",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
+  },
+  {
+   "prov": "TO",
+   "cat": "igiene",
+   "prodotto": "Chicco Baby Moments amido di riso",
+   "formato": "250 g, dalla nascita",
+   "prezzo": 5.59,
+   "prezzoPieno": 6.99,
+   "al": "2027-05-09",
+   "link": "https://www.carrefour.it/p/chicco-baby-moments-amido-di-riso-0m--250-g/8058664129300.html",
+   "negozio": "Carrefour (spesa online)",
+   "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
+   "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
