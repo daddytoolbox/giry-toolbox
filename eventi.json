@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-21",
   "nota": "Prima versione: risorse ricorrenti. Gli eventi della settimana verranno aggiunti dall'aggiornamento automatico.",
   "eventi": [
     {
@@ -124,51 +124,38 @@
     },
     {
       "titolo": "Coccole e libri",
-      "data": "2026-12-14",
-      "dove": "Biblioteca civica Francesco Cognasso, Torino",
-      "eta": "gravidanza",
-      "tipo": "Lettura",
-      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì dalle 10 alle 12 fino a giugno 2027 (nello spazio 0-6). Prenotazione obbligatoria via email a lablettu@comune.torino.it; niente incontro il 28 dicembre.",
-      "link": "https://bct.comune.torino.it/eventi-attivita/coccole-e-libri-2",
-      "gratuito": null,
-      "prov": "TO",
-      "ora": "10:00"
-    },
-    {
-      "titolo": "Coccole e libri",
       "data": "2026-12-21",
       "dove": "Biblioteca civica Francesco Cognasso, Torino",
       "eta": "gravidanza",
       "tipo": "Lettura",
-      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì dalle 10 alle 12 fino a giugno 2027 (nello spazio 0-6). Prenotazione obbligatoria via email a lablettu@comune.torino.it; niente incontro il 28 dicembre.",
+      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì dalle 10 alle 12 fino a giugno 2027 (nello spazio 0-6). Prenotazione obbligatoria via email a lablettu@comune.torino.it; niente incontro il 28 dicembre e il 4 gennaio.",
       "link": "https://bct.comune.torino.it/eventi-attivita/coccole-e-libri-2",
       "gratuito": null,
       "prov": "TO",
       "ora": "10:00"
+    },
+    {
+      "titolo": "La sorpresa di Natale",
+      "data": "2026-12-22",
+      "dove": "Biblioteca civica Villa Amoretti, Torino",
+      "eta": "0-3",
+      "tipo": "Lettura",
+      "descr": "Letture ad alta voce per bambini da 0 a 6 anni e famiglie. Orario e prenotazione non sono indicati nel calendario delle biblioteche: controllali sulla pagina prima di andare.",
+      "link": "https://bct.comune.torino.it/eventi-attivita/la-sorpresa-di-natale",
+      "gratuito": null,
+      "prov": "TO"
     },
     {
       "titolo": "Coccole e libri",
-      "data": "2027-01-04",
+      "data": "2027-01-11",
       "dove": "Biblioteca civica Francesco Cognasso, Torino",
       "eta": "gravidanza",
       "tipo": "Lettura",
-      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì dalle 10 alle 12 fino a giugno 2027 (nello spazio 0-6). Prenotazione obbligatoria via email a lablettu@comune.torino.it; niente incontro il 28 dicembre.",
+      "descr": "Letture per donne in gravidanza e bambini fino a 1 anno, ogni lunedì dalle 10 alle 12 fino a giugno 2027 (nello spazio 0-6). Prenotazione obbligatoria via email a lablettu@comune.torino.it; niente incontro il 28 dicembre e il 4 gennaio.",
       "link": "https://bct.comune.torino.it/eventi-attivita/coccole-e-libri-2",
       "gratuito": null,
       "prov": "TO",
       "ora": "10:00"
-    },
-    {
-      "titolo": "Storie piccine",
-      "data": "2026-12-16",
-      "ora": "16:30",
-      "dove": "Biblioteca civica Francesco Cognasso, Torino",
-      "eta": "0-3",
-      "tipo": "Lettura",
-      "descr": "Letture per bambini da 1 a 6 anni con le famiglie, ogni mercoledì dalle 16:30 alle 18:30 (pausa dal 23 dicembre al 6 gennaio). Prenotazione consigliata via email a lablettu@comune.torino.it.",
-      "link": "https://bct.comune.torino.it/eventi-attivita/storie-piccine-4",
-      "gratuito": null,
-      "prov": "TO"
     }
   ],
   "province": {

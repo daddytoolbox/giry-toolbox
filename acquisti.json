@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-02",
- "richiamiVerificati": "2026-12-14",
+ "richiamiVerificati": "2026-12-21",
  "intro": "Qui il marchio non conta: contano i test di laboratorio indipendenti, le sostanze nocive e il prezzo. Ogni consiglio riporta chi l'ha testato, quando e quanto costava.",
  "metodo": [
   "**Test indipendenti prima di tutto**: ADAC, ÖAMTC e TCS (seggiolini, due volte l'anno), Stiftung Warentest, Öko-Test, Altroconsumo, Which?.",
@@ -180,7 +180,11 @@
         "Solo Isofix con piede di supporto, prezzo alto"
        ],
        "dettagli": "40–105 cm · contromarcia fino a 105 cm",
-       "link": "https://www.oeamtc.at/tests/kindersitztest/kindersitztest-2026-herbst/recaro-toron-1-90010720"
+       "link": "https://www.oeamtc.at/tests/kindersitztest/kindersitztest-2026-herbst/recaro-toron-1-90010720",
+       "prezzoOggi": {
+        "valore": "549,99 € + 10,95 € di spedizione (babyartikel.de, consegna in Italia)",
+        "data": "2026-12-21"
+       }
       },
       {
        "nome": "Cybex Sirona Ti",
@@ -260,8 +264,8 @@
        "dettagli": "100–150 cm · dai 4 anni circa",
        "link": "https://www.oeamtc.at/tests/kindersitztest/kindersitztest-2026-fruehjahr/kinderkraft-junior-fix-2-i-size-87042848",
        "prezzoOggi": {
-        "valore": "89,90 €",
-        "data": "2026-11-02"
+        "valore": "84,90 € (Amazon.it Marketplace, spedizione inclusa)",
+        "data": "2026-12-21"
        }
       },
       {
@@ -685,8 +689,8 @@
        "riassuntoDa": "heidelberg24 (giornale)",
        "link": "https://www.heidelberg24.de/verbraucher/einkauf-test/babytragen-im-test-stiftung-warentest-ergebnisse-mangelhaft-faellt-durch-94389618.html",
        "prezzoOggi": {
-        "valore": "57,65 €",
-        "data": "2026-11-02"
+        "valore": "69,90 € (Amazon.it Marketplace, spedizione inclusa)",
+        "data": "2026-12-21"
        }
       }
      ]
@@ -811,8 +815,8 @@
        "riassuntoDa": "Stiftung Warentest (sintesi dei risultati del Consumentenbond)",
        "link": "https://www.test.de/Babyphones-im-Test-Die-Einfachen-sind-die-Besten-6322300-0/",
        "prezzoOggi": {
-        "valore": "124,73 € (Galaxus.it)",
-        "data": "2026-11-30"
+        "valore": "124,73 € (Galaxus.it, consegna prevista a gennaio)",
+        "data": "2026-12-21"
        }
       },
       {
@@ -866,7 +870,11 @@
         "Test del 2022: il modello in vendita oggi potrebbe essere cambiato"
        ],
        "riassuntoDa": "inFranken (giornale)",
-       "link": "https://www.infranken.de/ratgeber/verbraucher/babyphones-bei-stiftung-warentest-das-sind-die-testsieger-art-5680576"
+       "link": "https://www.infranken.de/ratgeber/verbraucher/babyphones-bei-stiftung-warentest-das-sind-die-testsieger-art-5680576",
+       "prezzoOggi": {
+        "valore": "49,99 € + 10,95 € di spedizione (babyartikel.de, consegna in Italia)",
+        "data": "2026-12-21"
+       }
       },
       {
        "nome": "Philips Avent SCD713 (solo audio)",
@@ -889,8 +897,8 @@
        "riassuntoDa": "inFranken (giornale)",
        "link": "https://www.infranken.de/ratgeber/verbraucher/babyphones-bei-stiftung-warentest-das-sind-die-testsieger-art-5680576",
        "prezzoOggi": {
-        "valore": "124,73 € (Galaxus.it)",
-        "data": "2026-11-30"
+        "valore": "124,73 € (Galaxus.it, consegna prevista a gennaio)",
+        "data": "2026-12-21"
        }
       },
       {
