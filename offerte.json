@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19",
+ "aggiornato": "2026-12-22",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,46 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Acqua & Sapone",
-   "tipo": "supermercato",
-   "volantino": "Volantino nazionale",
-   "dal": "2026-11-29",
-   "al": "2026-12-19",
-   "link": "https://www.acquaesapone.it/offerte-nazionali/tlp-17-26/",
-   "fonte": "sito ufficiale (volantino in immagini)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Acqua & Sapone",
-   "tipo": "supermercato",
-   "volantino": "Volantino di Natale (con cashback Pampers)",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice e scontOmaggio (trascrizioni del volantino, fonti secondarie). Volantino valido anche in Piemonte; controlla il tuo punto vendita"
-  },
-  {
-   "prov": "TO",
-   "nome": "Aldi",
-   "tipo": "discount",
-   "volantino": "Volantino settimanale",
-   "dal": "2026-12-14",
-   "al": "2026-12-20",
-   "link": "https://www.anteprimavolantino.it/153371/volantino-aldi-dal-14-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria). Nessuna offerta su pannolini o prodotti per neonati"
-  },
-  {
-   "prov": "TO",
-   "nome": "Conad Superstore",
-   "tipo": "supermercato",
-   "volantino": "Buono spesa 10 € Superstore Piemonte",
-   "dal": "2026-12-14",
-   "al": "2026-12-20",
-   "link": "https://www.promoqui.it/volantino/conad-superstore/1767556",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
   {
    "prov": "TO",
    "nome": "Carrefour Iper",
@@ -562,74 +522,6 @@
    "prodotto": "Huggies Unistar pannolini, misure assortite",
    "formato": "Pezzi e prezzo pieno non indicati: prezzo al pannolino non calcolabile",
    "prezzo": 2.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
-   "cat": "pannolini",
-   "prodotto": "Pampers Baby Dry o Baby Dry Mutandino, misure assortite",
-   "formato": "1 confezione (pezzi non indicati); 2 confezioni 18,90 €, 3 confezioni 24,90 €",
-   "prezzo": 10.9,
-   "condizioni": "cashback Pampers fino a 15 € ogni 30 € di prodotti (10 € senza un Mutandino), scontrino da caricare sull'app Coccole Pampers entro 15 giorni"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
-   "cat": "pannolini",
-   "prodotto": "Pampers Progressi o Progressi Mutandino, misure assortite",
-   "formato": "1 confezione (pezzi non indicati); 2 confezioni 16,90 €",
-   "prezzo": 8.9,
-   "condizioni": "cashback Pampers fino a 15 € ogni 30 € di prodotti (10 € senza un Mutandino), scontrino da caricare sull'app Coccole Pampers entro 15 giorni",
-   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria); prezzo pieno da OfferteVolantini (aggregatore)",
-   "cat": "salviette",
-   "prodotto": "Soffice Baby salviette",
-   "formato": "72 salviette",
-   "pezzi": 72,
-   "prezzo": 0.79,
-   "prezzoPieno": 0.99
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
-   "cat": "salviette",
-   "prodotto": "Farmacotone Naturalbebé salviette",
-   "formato": "72 salviette",
-   "pezzi": 72,
-   "prezzo": 1.49
-  },
-  {
-   "prov": "TO",
-   "negozio": "Acqua & Sapone",
-   "dal": "2026-12-07",
-   "al": "2026-12-20",
-   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-acqua-e-sapone/",
-   "fonte": "Scontrino Felice (trascrizione del volantino, fonte secondaria). Prezzo pieno non indicato",
-   "cat": "salviette",
-   "prodotto": "Fresh&Clean salviette baby Comfort o Delicate",
-   "formato": "2 × 72 salviette",
-   "pezzi": 144,
-   "prezzo": 2.99,
-   "condizioni": "in omaggio animaletti 3D da montare"
   },
   {
    "prov": "TO",
