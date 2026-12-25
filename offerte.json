@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-25",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,116 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Carrefour Iper",
-   "tipo": "supermercato",
-   "volantino": "Catalogo Giocattolo",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/volantino/carrefour-ipermercati/1725273",
-   "fonte": "PromoQui (aggregatore)",
-   "dal": "2026-10-23"
-  },
-  {
-   "prov": "TO",
-   "nome": "Bennet",
-   "tipo": "supermercato",
-   "volantino": "Giocattoli e addobbi speciali",
-   "dal": "2026-11-05",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/torino/bennet",
-   "fonte": "PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Esselunga",
-   "tipo": "supermercato",
-   "volantino": "Voglia di Natale",
-   "dal": "2026-11-12",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/volantino/esselunga/1746884",
-   "fonte": "PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Carrefour Iper",
-   "tipo": "supermercato",
-   "volantino": "Occasioni di Natale",
-   "dal": "2026-11-02",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/volantino/carrefour-ipermercati/1732632",
-   "fonte": "PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Conad",
-   "tipo": "supermercato",
-   "volantino": "Catalogo ceste Spazio e Superstore Piemonte",
-   "dal": "2026-11-05",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/volantino/conad/1730628",
-   "fonte": "PromoQui (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Eurospin",
-   "tipo": "discount",
-   "volantino": "Volantino di Natale",
-   "dal": "2026-12-10",
-   "al": "2026-12-24",
-   "link": "https://www.anteprimavolantino.it/152571/volantino-eurospin-dal-10-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Prénatal",
-   "tipo": "infanzia",
-   "volantino": "Volantino di Natale",
-   "dal": "2026-12-01",
-   "al": "2026-12-24",
-   "link": "https://www.portavolantino.it/prenatal/prenatal-volantino-da-martedi-01-12-2026-175744/",
-   "fonte": "PortaVolantino (aggregatore). La trascrizione non riporta i prezzi: controlla il volantino in negozio"
-  },
-  {
-   "prov": "TO",
-   "nome": "Bennet",
-   "tipo": "supermercato",
-   "volantino": "Il Natale",
-   "dal": "2026-12-10",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/volantino/bennet/1775088",
-   "fonte": "PromoQui e DoveConviene Torino (aggregatori)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Bimbostore",
-   "tipo": "infanzia",
-   "volantino": "Buon Natale!",
-   "dal": "2026-12-03",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/torino/volantino/bimbo-store",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Toys Center",
-   "tipo": "infanzia",
-   "volantino": "3x2",
-   "dal": "2026-12-01",
-   "al": "2026-12-24",
-   "link": "https://www.promoqui.it/volantino/toys-center/1762859",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Prénatal",
-   "tipo": "infanzia",
-   "volantino": "Spendi e Riprendi: ogni 10 € spesi un buono da 10 €, con almeno 50 € di spesa",
-   "dal": "2026-12-01",
-   "al": "2026-12-24",
-   "link": "https://www.prenatal.com/spendi-e-riprendi/",
-   "fonte": "sito ufficiale. Non è uno sconto immediato: i buoni valgono dal 27 dicembre al 7 gennaio, uno ogni 30 € di puericultura e giocattoli"
-  },
   {
    "prov": "TO",
    "nome": "Carrefour Iper",
@@ -455,6 +345,26 @@
    "al": "2027-01-07",
    "link": "https://www.scontomaggio.com/volantini/anteprima-volantino-acqua-e-sapone-dicembre-gennaio-2027/",
    "fonte": "scontOmaggio e AnteprimaVolantino (trascrizioni, fonti secondarie). Valido anche in Piemonte. Sul cashback Pampers (spesa di 40 €) non concordano: 20 € con un Mutandino fino al 5 gennaio per la prima, 10 € fino al 9 gennaio per la seconda. Leggi il regolamento prima di comprare"
+  },
+  {
+   "prov": "TO",
+   "nome": "Eurospin",
+   "tipo": "discount",
+   "volantino": "Speciale Capodanno",
+   "dal": "2026-12-28",
+   "al": "2027-01-03",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (anteprime del volantino, fonti secondarie): controlla le offerte nel tuo punto vendita"
+  },
+  {
+   "prov": "TO",
+   "nome": "Carrefour Iper",
+   "tipo": "supermercato",
+   "volantino": "Volantino di Capodanno ed Epifania (Piemonte)",
+   "dal": "2026-12-28",
+   "al": "2027-01-06",
+   "link": "https://www.volantinodomani.it/carrefour",
+   "fonte": "VolantinoDomani (aggregatore, fonte secondaria): volantino annunciato \"in arrivo\" per gli iper del Piemonte"
   }
  ],
  "offerte": [
@@ -647,32 +557,6 @@
   },
   {
    "prov": "TO",
-   "negozio": "Carrefour (spesa online)",
-   "cat": "pappe",
-   "prodotto": "Mellin Merenda di frutta 100%, gusti assortiti",
-   "formato": "90 g, dai 6 mesi",
-   "prezzo": 0.59,
-   "condizioni": "6 € di sconto ogni 15 € di prodotti selezionati (massimo 24 €); solo online; il 16/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
-   "al": "2026-12-23",
-   "link": "https://www.carrefour.it/spesa-online/prodotti-prima-infanzia/",
-   "fonte": "Sito ufficiale Carrefour, letto il 16/12/2026; data di inizio non indicata. Prezzo pieno non indicato"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Carrefour Iper",
-   "cat": "giochi",
-   "prodotto": "VTech Super Primi Passi Parlante 2 in 1",
-   "formato": "età non indicata nella trascrizione",
-   "prezzo": 34.9,
-   "prezzoPieno": 44.9,
-   "condizioni": "potrebbe servire la carta SpesAmica Payback",
-   "dal": "2026-10-23",
-   "al": "2026-12-24",
-   "link": "https://www.anteprimavolantino.it/143314/volantino-carrefour-giocattoli-natale-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione del Catalogo Giocattolo, fonte secondaria)"
-  },
-  {
-   "prov": "TO",
    "negozio": "Lidl",
    "cat": "abbigliamento",
    "prodotto": "Lupilu tuta da neonati Disney",
@@ -709,50 +593,6 @@
    "al": "2026-12-31",
    "link": "https://www.offertevolantini.it/negozi/acqua-e-sapone/offerte/pampers-pannolini-sole-luna-offerta-70397865/",
    "fonte": "OfferteVolantini (aggregatore, fonte secondaria). La pagina non dice in quali regioni vale: controlla il tuo punto vendita"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Bimbostore",
-   "cat": "pannolini",
-   "prodotto": "Pampers Sole e Luna Esapack taglia 4 (7-18 kg)",
-   "formato": "102 pannolini (confronto con un riferimento di taglia 1)",
-   "pezzi": 102,
-   "prezzo": 26.99,
-   "prezzoPieno": 35.29,
-   "condizioni": "online il 19/12 risultava esaurito: chiedi in negozio",
-   "dal": "2026-12-03",
-   "al": "2026-12-24",
-   "link": "https://www.bimbostore.com/prodotto/pampers-esapack-sole-e-luna-taglia-maxi-102-pz/",
-   "fonte": "Prezzi e pezzi dal sito ufficiale; date del volantino da PromoQui Torino (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Bimbostore",
-   "cat": "pannolini",
-   "prodotto": "Huggies Little Movers Megapack taglia 3 (4-9 kg)",
-   "formato": "126 pannolini (confronto con un riferimento di taglia 1)",
-   "pezzi": 126,
-   "prezzo": 28.99,
-   "prezzoPieno": 30.99,
-   "condizioni": "sul sito il 19/12 era a 22,99 € ma esaurito: in negozio chiedi quale prezzo vale",
-   "dal": "2026-12-03",
-   "al": "2026-12-24",
-   "link": "https://www.bimbostore.com/prodotto/huggies-ultra-comfort-megapack-tg-3-126-pezzi/",
-   "fonte": "PromoQui (aggregatore), volantino Buon Natale! di Torino; numero di pezzi dal sito ufficiale"
-  },
-  {
-   "prov": "TO",
-   "negozio": "Bimbostore",
-   "cat": "pannolini",
-   "prodotto": "Pampers Progressi kit primi mesi",
-   "formato": "84 pannolini (56 Newborn + 28 Mini)",
-   "pezzi": 84,
-   "prezzo": 21.99,
-   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)",
-   "dal": "2026-12-03",
-   "al": "2026-12-24",
-   "link": "https://www.bimbostore.com/prodotto/pampers-kit-primi-mesi-progressi-scorta-primi-mesi-x84-2828-newborn-28-mini/",
-   "fonte": "PromoQui (aggregatore), volantino Buon Natale! di Torino; numero di pezzi dal sito ufficiale. Prezzo pieno non indicato"
   },
   {
    "prov": "TO",
@@ -794,6 +634,30 @@
    "negozio": "Carrefour (spesa online)",
    "condizioni": "solo online; il 19/12 il sito lo segnava \"al momento non disponibile\": controlla con il tuo indirizzo di consegna",
    "fonte": "Sito ufficiale Carrefour, letto il 19/12/2026; data di inizio non indicata"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Eurospin",
+   "cat": "abbigliamento",
+   "prodotto": "Disney set bebè 3 pezzi",
+   "formato": "taglie e prezzo pieno non indicati nella trascrizione",
+   "prezzo": 12.99,
+   "dal": "2026-12-28",
+   "al": "2027-01-03",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
+   "fonte": "Scontrino Felice (anteprima del volantino, fonte secondaria); fino a esaurimento scorte"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Eurospin",
+   "cat": "abbigliamento",
+   "prodotto": "Disney scarpine bimbo/bimba",
+   "formato": "taglie e prezzo pieno non indicati nella trascrizione",
+   "prezzo": 7.99,
+   "dal": "2026-12-28",
+   "al": "2027-01-03",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
+   "fonte": "Scontrino Felice (anteprima del volantino, fonte secondaria); fino a esaurimento scorte"
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
