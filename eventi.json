@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-21",
+  "aggiornato": "2026-12-28",
   "nota": "Prima versione: risorse ricorrenti. Gli eventi della settimana verranno aggiunti dall'aggiornamento automatico.",
   "eventi": [
     {
@@ -124,7 +124,7 @@
     },
     {
       "titolo": "Coccole e libri",
-      "data": "2026-12-21",
+      "data": "2027-01-11",
       "dove": "Biblioteca civica Francesco Cognasso, Torino",
       "eta": "gravidanza",
       "tipo": "Lettura",
@@ -135,19 +135,43 @@
       "ora": "10:00"
     },
     {
-      "titolo": "La sorpresa di Natale",
-      "data": "2026-12-22",
-      "dove": "Biblioteca civica Villa Amoretti, Torino",
+      "titolo": "La Befana nel camino",
+      "data": "2027-01-09",
+      "ora": "11:00",
+      "dove": "Biblioteca civica Villa Amoretti (sala ragazzi), Torino",
+      "eta": "tutti",
+      "tipo": "Lettura",
+      "descr": "Letture ad alta voce per bambini: la Befana scende dal camino e insieme si cercano le calze. Ingresso libero fino a esaurimento posti, prenotazione al 392 8212667; l'età non è indicata.",
+      "link": "https://bct.comune.torino.it/eventi-attivita/la-befana-nel-camino",
+      "gratuito": true,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Scarti di genio: diamo nuova vita alle cose",
+      "data": "2027-01-12",
+      "dove": "Biblioteca civica Bianca Guidetti Serra, Torino",
+      "eta": "tutti",
+      "tipo": "Laboratorio",
+      "descr": "Laboratorio creativo di riuso \"da 0 a 99 anni\", a martedì alterni. Orario e modalità di partecipazione sono sulla pagina della biblioteca: controllali prima di andare.",
+      "link": "https://bct.comune.torino.it/eventi-attivita/scarti-di-genio-diamo-nuova-vita-alle-cose-1",
+      "gratuito": null,
+      "prov": "TO"
+    },
+    {
+      "titolo": "Storie a sorpresa",
+      "data": "2027-01-13",
+      "ora": "17:00",
+      "dove": "Biblioteca civica Luigi Carluccio, Torino",
       "eta": "0-3",
       "tipo": "Lettura",
-      "descr": "Letture ad alta voce per bambini da 0 a 6 anni e famiglie. Orario e prenotazione non sono indicati nel calendario delle biblioteche: controllali sulla pagina prima di andare.",
-      "link": "https://bct.comune.torino.it/eventi-attivita/la-sorpresa-di-natale",
+      "descr": "Letture per bambini dai 2 ai 6 anni, ogni mercoledì dalle 17 alle 18 fino a giugno 2027 (niente incontro il 6 gennaio). La pagina non indica prenotazione né costi.",
+      "link": "https://bct.comune.torino.it/eventi-attivita/storie-a-sorpresa",
       "gratuito": null,
       "prov": "TO"
     },
     {
       "titolo": "Coccole e libri",
-      "data": "2027-01-11",
+      "data": "2027-01-18",
       "dove": "Biblioteca civica Francesco Cognasso, Torino",
       "eta": "gravidanza",
       "tipo": "Lettura",
