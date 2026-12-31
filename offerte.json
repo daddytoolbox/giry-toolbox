@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28",
+ "aggiornato": "2026-12-31",
  "province": {
   "TO": {
    "nome": "Torino",
@@ -16,36 +16,6 @@
   "**Non pubblichiamo offerte sul latte artificiale né su biberon e tettarelle**: per il latte per lattanti le promozioni nei negozi sono vietate dalla legge (D.M. 82/2009, art. 12); per scelta, in linea con il Codice OMS, escludiamo anche latte di proseguimento, biberon e tettarelle."
  ],
  "negozi": [
-  {
-   "prov": "TO",
-   "nome": "Conad",
-   "tipo": "supermercato",
-   "volantino": "Buone Feste",
-   "dal": "2026-12-14",
-   "al": "2026-12-28",
-   "link": "https://www.promoqui.it/volantino/conad/1767470",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Conad Superstore",
-   "tipo": "supermercato",
-   "volantino": "Buone Feste",
-   "dal": "2026-12-14",
-   "al": "2026-12-28",
-   "link": "https://www.promoqui.it/volantino/conad-superstore/1767504",
-   "fonte": "PromoQui Torino (aggregatore)"
-  },
-  {
-   "prov": "TO",
-   "nome": "Penny",
-   "tipo": "discount",
-   "volantino": "Natale Penny",
-   "dal": "2026-12-17",
-   "al": "2026-12-28",
-   "link": "https://www.anteprimavolantino.it/155459/volantino-penny-dal-17-dicembre-2026/",
-   "fonte": "AnteprimaVolantino (trascrizione, fonte secondaria) e PortaVolantino (aggregatore). Nessuna offerta per bambini; la pagina non dice in quali regioni vale"
-  },
   {
    "prov": "TO",
    "nome": "Iperbimbo",
@@ -365,6 +335,76 @@
    "al": "2027-01-06",
    "link": "https://www.promoqui.it/torino/ipercoop",
    "fonte": "PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Conad",
+   "tipo": "supermercato",
+   "volantino": "Più buoni Per Tutti!",
+   "dal": "2026-12-27",
+   "al": "2026-12-31",
+   "link": "https://www.promoqui.it/volantino/conad/1793040",
+   "fonte": "PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Conad City",
+   "tipo": "supermercato",
+   "volantino": "Più buoni Per Tutti!",
+   "dal": "2026-12-27",
+   "al": "2026-12-31",
+   "link": "https://www.promoqui.it/volantino/conad-city/1793072",
+   "fonte": "PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Penny",
+   "tipo": "discount",
+   "volantino": "Buon Anno",
+   "dal": "2026-12-29",
+   "al": "2027-01-06",
+   "link": "https://www.promoqui.it/torino/penny",
+   "fonte": "PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Coop",
+   "tipo": "supermercato",
+   "volantino": "Il Natale in Tavola",
+   "dal": "2026-12-21",
+   "al": "2027-01-06",
+   "link": "https://www.promoqui.it/volantino/coop/1786301",
+   "fonte": "PromoQui Torino (aggregatore)"
+  },
+  {
+   "prov": "TO",
+   "nome": "Esselunga",
+   "tipo": "supermercato",
+   "volantino": "Un monte di sconti (con Pampers Progressi in offerta)",
+   "dal": "2027-01-02",
+   "al": "2027-01-13",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-esselunga/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (anteprime del volantino, fonti secondarie)"
+  },
+  {
+   "prov": "TO",
+   "nome": "MD",
+   "tipo": "discount",
+   "volantino": "Volantino dal 2 gennaio",
+   "dal": "2027-01-02",
+   "al": "2027-01-12",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-md/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (anteprime del volantino, fonti secondarie); la pagina non dice in quali regioni vale"
+  },
+  {
+   "prov": "TO",
+   "nome": "Eurospin",
+   "tipo": "discount",
+   "volantino": "Speciale Benessere",
+   "dal": "2027-01-04",
+   "al": "2027-01-10",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-eurospin/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (anteprime del volantino, fonti secondarie). Nessuna offerta per neonati nella trascrizione"
   }
  ],
  "offerte": [
@@ -503,20 +543,6 @@
   },
   {
    "prov": "TO",
-   "negozio": "Conad",
-   "cat": "pannolini",
-   "prodotto": "Pampers Progressi o Progressi Mutandino",
-   "formato": "confezione (pezzi non indicati)",
-   "prezzo": 8.79,
-   "prezzoPieno": 10.99,
-   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)",
-   "dal": "2026-12-14",
-   "al": "2026-12-28",
-   "link": "https://www.promoqui.it/volantino/conad/1767470",
-   "fonte": "PromoQui (aggregatore), volantino Buone Feste elencato tra quelli di Torino; il prezzo cambia tra le zone Conad"
-  },
-  {
-   "prov": "TO",
    "negozio": "Acqua & Sapone",
    "cat": "pannolini",
    "prodotto": "Pampers Sole e Luna pannolini",
@@ -591,6 +617,33 @@
    "al": "2027-01-06",
    "link": "https://www.promoqui.it/torino/bennet",
    "fonte": "PromoQui Torino (aggregatore, fonte secondaria), volantino Benvenuto anno nuovo; numero di pannolini non indicato: controlla in negozio il prezzo al pezzo"
+  },
+  {
+   "prov": "TO",
+   "negozio": "Esselunga",
+   "cat": "pannolini",
+   "prodotto": "Pampers Progressi pannolini, Mega Pacco o Super Scorta",
+   "formato": "confezione scorta: pezzi e taglie non indicati nella trascrizione",
+   "prezzo": 29.99,
+   "condizioni": "il 2° pezzo costa 23,99 € con Carta Fìdaty, nello stesso scontrino",
+   "test": "2° nei test Altroconsumo (taglia 1, Progressi Newborn)",
+   "dal": "2027-01-02",
+   "al": "2027-01-13",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-esselunga/",
+   "fonte": "Scontrino Felice e AnteprimaVolantino (anteprime del volantino, fonti secondarie). Scontrino Felice scrive \"invece di 59,98 €\", cioè il prezzo di due confezioni: non lo usiamo come prezzo pieno. Controlla in negozio il prezzo al pezzo"
+  },
+  {
+   "prov": "TO",
+   "negozio": "MD",
+   "cat": "salviette",
+   "prodotto": "Piccolino Baby salviettine cambio pannolino",
+   "formato": "80 salviette",
+   "pezzi": 80,
+   "prezzo": 1.0,
+   "dal": "2027-01-02",
+   "al": "2027-01-12",
+   "link": "https://www.scontrinofelice.it/volantini/anteprima-nuovo-volantino-md/",
+   "fonte": "Scontrino Felice (anteprima del volantino, fonte secondaria); prezzo pieno non indicato"
   }
  ],
  "nota": "Molti volantini sono pubblicati solo come immagini: per questo l'elenco delle offerte sui singoli prodotti è incompleto. Qui trovi tutti i negozi con un volantino attivo, in ordine di scadenza.",
