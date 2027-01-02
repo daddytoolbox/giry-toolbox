@@ -226,7 +226,7 @@
   function vistaProfilo(primo) {
     const p = store.get("profilo", { stato: "attesa", data: "", nome: "", citta: "Torino" });
     $app.innerHTML = `
-      ${primo ? `<div class="welcome"><img src="icon-512.png?v=36" alt=""><h1>Benvenuti in Giry toolbox</h1>
+      ${primo ? `<div class="welcome"><img src="icon-512.png?v=37" alt=""><h1>Benvenuti in Giry toolbox</h1>
         <p>Due informazioni e l'app si adatta da sola, settimana dopo settimana.</p></div>
       <section class="card soft c3"><p class="kicker">👫 L'altro genitore usa già l'app?</p>
         <p>Non serve reinserire i dati: incolla il suo link d'invito e arriva tutto da solo.</p>
@@ -911,7 +911,7 @@
       ${prossime.length ? `<h2 class="sec">⏳ Prossime scadenze</h2><div class="glist">${prossime.map(({ x, s }) => `<a class="grow" href="#/burocrazia" data-apri="${x.id}"><span class="gi c5">${x.emo}</span><span class="gt"><strong>${esc(x.titolo)}</strong><small class="sc-${s.cls}">${esc(s.breve)}${f.stato === "attesa" ? " (data presunta)" : ""}</small></span><span class="chev">›</span></a>`).join("")}</div>` : ""}
       <div class="chips buro-chips">${BU.fasi.map(fa => `<a class="chip" href="#/burocrazia" data-f="${fa.id}" aria-pressed="${fa.id === faseOra}">${fa.emo} ${esc(fa.titolo)}</a>`).join("")}<a class="chip" href="#/burocrazia" data-f="bonus">💶 Bonus</a><a class="chip" href="#/burocrazia" data-f="congedi">👔 Congedi</a></div>
       ${BU.fasi.map(fa => `<h2 class="sec" id="f-${fa.id}">${fa.emo} ${esc(fa.titolo)}${fa.id === faseOra ? ` <span class="pill on">Adesso</span>` : ""}</h2>${fa.passi.map(passo).join("")}`).join("")}
-      <h2 class="sec" id="f-bonus">💶 Bonus e agevolazioni 2026</h2>
+      <h2 class="sec" id="f-bonus">💶 Bonus e agevolazioni in vigore</h2>
       ${BU.bonus.map(scheda).join("")}
       <h2 class="sec" id="f-congedi">👔 Lavoro e congedi</h2>
       ${BU.congedi.map(scheda).join("")}
